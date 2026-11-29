@@ -331,35 +331,35 @@ export default function PicadoLabsPage() {
           </header>
 
           {/* Verified Real-World Organization Metrics */}
-          <div className={styles.metricsGrid} style={{ marginTop: '2.5rem', marginBottom: '1.5rem' }}>
-            <div className={styles.metricCard}>
+          <div className={styles.metricsGrid} style={{ marginTop: '2.25rem', marginBottom: '1.5rem' }}>
+            <div className={styles.metricCard} style={{ borderTop: '2px solid rgba(16, 185, 129, 0.5)' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <span className={styles.metricValue} style={{ color: '#10B981' }}>7.2k+</span>
-                <Download size={18} style={{ color: '#10B981', opacity: 0.8 }} />
+                <span className={styles.metricValue} style={{ color: '#F5F5F7' }}>7.2k+</span>
+                <Download size={17} style={{ color: '#34D399' }} />
               </div>
               <span className={styles.metricLabel}>Total Downloads</span>
             </div>
 
-            <div className={styles.metricCard}>
+            <div className={styles.metricCard} style={{ borderTop: '2px solid rgba(56, 189, 248, 0.5)' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <span className={styles.metricValue} style={{ color: '#38BDF8' }}>42+</span>
-                <Users size={18} style={{ color: '#38BDF8', opacity: 0.8 }} />
+                <span className={styles.metricValue} style={{ color: '#F5F5F7' }}>42+</span>
+                <Users size={17} style={{ color: '#38BDF8' }} />
               </div>
               <span className={styles.metricLabel}>Unique Contributors</span>
             </div>
 
-            <div className={styles.metricCard}>
+            <div className={styles.metricCard} style={{ borderTop: '2px solid rgba(255, 77, 79, 0.5)' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <span className={styles.metricValue} style={{ color: 'var(--vg-accent, #FF4D4F)' }}>4</span>
-                <Package size={18} style={{ color: 'var(--vg-accent, #FF4D4F)', opacity: 0.8 }} />
+                <span className={styles.metricValue} style={{ color: '#F5F5F7' }}>4</span>
+                <Package size={17} style={{ color: '#FF4D4F' }} />
               </div>
               <span className={styles.metricLabel}>Core Systems</span>
             </div>
 
-            <div className={styles.metricCard}>
+            <div className={styles.metricCard} style={{ borderTop: '2px solid rgba(250, 204, 21, 0.5)' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <span className={styles.metricValue} style={{ color: '#FACC15' }}>47+</span>
-                <GitFork size={18} style={{ color: '#FACC15', opacity: 0.8 }} />
+                <span className={styles.metricValue} style={{ color: '#F5F5F7' }}>47+</span>
+                <GitFork size={17} style={{ color: '#FACC15' }} />
               </div>
               <span className={styles.metricLabel}>GitHub Forks</span>
             </div>
@@ -367,44 +367,43 @@ export default function PicadoLabsPage() {
 
           {/* Architecture Lifecycle Sequence */}
           <div style={{
-            background: '#07070A',
+            background: '#0A0A0E',
             border: '1px solid rgba(255, 255, 255, 0.08)',
             borderRadius: 12,
             padding: '1.25rem 1.5rem',
-            marginBottom: '2rem',
-            boxShadow: '0 8px 24px rgba(0, 0, 0, 0.4)'
+            marginBottom: '1.5rem',
           }}>
-            <div style={{ fontSize: '0.72rem', color: '#787880', textTransform: 'uppercase', letterSpacing: '0.06em', fontFamily: 'monospace', marginBottom: '0.75rem' }}>
+            <div style={{ fontSize: '0.7rem', color: '#787880', textTransform: 'uppercase', letterSpacing: '0.08em', fontFamily: 'var(--ifm-font-family-monospace, monospace)', marginBottom: '0.85rem', fontWeight: 600 }}>
               PicadoLabs 4-Stage Software Engineering Lifecycle
             </div>
             <div style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-              gap: '1rem',
-              alignItems: 'center'
+              gap: '0.85rem',
+              alignItems: 'stretch'
             }}>
-              <div style={{ background: '#0D0D12', border: '1px solid rgba(255, 255, 255, 0.06)', borderRadius: 8, padding: '0.85rem 1rem' }}>
-                <div style={{ fontSize: '0.7rem', color: '#10B981', fontWeight: 700, letterSpacing: '0.04em' }}>01 PLAN</div>
-                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.15rem' }}>build-with-ai</div>
-                <div style={{ fontSize: '0.75rem', color: '#8E8E93', marginTop: '0.2rem' }}>Local Context Store</div>
+              <div style={{ background: '#0E0E14', border: '1px solid rgba(255, 255, 255, 0.07)', borderTop: '2px solid #10B981', borderRadius: 8, padding: '0.9rem 1rem' }}>
+                <div style={{ fontSize: '0.68rem', color: '#34D399', fontWeight: 700, letterSpacing: '0.06em', fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>01 PLAN</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.2rem' }}>build-with-ai</div>
+                <div style={{ fontSize: '0.76rem', color: '#9CA3AF', marginTop: '0.2rem' }}>Local Context Store</div>
               </div>
 
-              <div style={{ background: '#0D0D12', border: '1px solid rgba(255, 255, 255, 0.06)', borderRadius: 8, padding: '0.85rem 1rem' }}>
-                <div style={{ fontSize: '0.7rem', color: '#38BDF8', fontWeight: 700, letterSpacing: '0.04em' }}>02 ROUTE</div>
-                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.15rem' }}>AI Model Router</div>
-                <div style={{ fontSize: '0.75rem', color: '#8E8E93', marginTop: '0.2rem' }}>Sub-3ms Pareto Routing</div>
+              <div style={{ background: '#0E0E14', border: '1px solid rgba(255, 255, 255, 0.07)', borderTop: '2px solid #38BDF8', borderRadius: 8, padding: '0.9rem 1rem' }}>
+                <div style={{ fontSize: '0.68rem', color: '#38BDF8', fontWeight: 700, letterSpacing: '0.06em', fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>02 ROUTE</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.2rem' }}>AI Model Router</div>
+                <div style={{ fontSize: '0.76rem', color: '#9CA3AF', marginTop: '0.2rem' }}>Sub-3ms Pareto Routing</div>
               </div>
 
-              <div style={{ background: '#0D0D12', border: '1px solid rgba(255, 255, 255, 0.06)', borderRadius: 8, padding: '0.85rem 1rem' }}>
-                <div style={{ fontSize: '0.7rem', color: '#C084FC', fontWeight: 700, letterSpacing: '0.04em' }}>03 EXECUTE</div>
-                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.15rem' }}>Terminal Agent</div>
-                <div style={{ fontSize: '0.75rem', color: '#8E8E93', marginTop: '0.2rem' }}>Sandbox &amp; Verify</div>
+              <div style={{ background: '#0E0E14', border: '1px solid rgba(255, 255, 255, 0.07)', borderTop: '2px solid #A855F7', borderRadius: 8, padding: '0.9rem 1rem' }}>
+                <div style={{ fontSize: '0.68rem', color: '#C084FC', fontWeight: 700, letterSpacing: '0.06em', fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>03 EXECUTE</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.2rem' }}>Terminal Agent</div>
+                <div style={{ fontSize: '0.76rem', color: '#9CA3AF', marginTop: '0.2rem' }}>Sandbox &amp; Verify</div>
               </div>
 
-              <div style={{ background: '#0D0D12', border: '1px solid rgba(255, 255, 255, 0.06)', borderRadius: 8, padding: '0.85rem 1rem' }}>
-                <div style={{ fontSize: '0.7rem', color: '#FACC15', fontWeight: 700, letterSpacing: '0.04em' }}>04 EVALUATE</div>
-                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.15rem' }}>AgentBench</div>
-                <div style={{ fontSize: '0.75rem', color: '#8E8E93', marginTop: '0.2rem' }}>12 Polyglot Tasks</div>
+              <div style={{ background: '#0E0E14', border: '1px solid rgba(255, 255, 255, 0.07)', borderTop: '2px solid #FACC15', borderRadius: 8, padding: '0.9rem 1rem' }}>
+                <div style={{ fontSize: '0.68rem', color: '#FACC15', fontWeight: 700, letterSpacing: '0.06em', fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>04 EVALUATE</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F5F5F7', marginTop: '0.2rem' }}>AgentBench</div>
+                <div style={{ fontSize: '0.76rem', color: '#9CA3AF', marginTop: '0.2rem' }}>12 Polyglot Tasks</div>
               </div>
             </div>
           </div>
@@ -416,55 +415,54 @@ export default function PicadoLabsPage() {
             borderRadius: 12,
             padding: '1.25rem 1.5rem',
             marginBottom: '2.5rem',
-            boxShadow: '0 8px 24px rgba(0, 0, 0, 0.4)'
           }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.9rem', flexWrap: 'wrap', gap: '0.5rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <Terminal size={16} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
-                <span style={{ fontSize: '0.92rem', fontWeight: 700, color: '#F5F5F7' }}>Install Open-Source Packages</span>
+                <Terminal size={15} style={{ color: '#38BDF8' }} />
+                <span style={{ fontSize: '0.9rem', fontWeight: 700, color: '#F5F5F7', letterSpacing: '-0.01em' }}>Install Open-Source Packages</span>
               </div>
-              <span style={{ fontSize: '0.72rem', color: '#787880', fontFamily: 'monospace' }}>Verified on npm &amp; PyPI</span>
+              <span style={{ fontSize: '0.7rem', color: '#787880', fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>Verified on npm &amp; PyPI</span>
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '0.75rem' }}>
-              <div style={{ background: '#000000', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 7, padding: '0.7rem 0.9rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
-                  <span style={{ fontSize: '0.72rem', color: '#10B981', fontWeight: 700 }}>build-with-ai</span>
-                  <a href="https://www.npmjs.com/package/build-with-ai" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#38BDF8', textDecoration: 'none' }}>
+              <div style={{ background: '#07070A', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 8, padding: '0.75rem 0.95rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
+                  <span style={{ fontSize: '0.72rem', color: '#34D399', fontWeight: 600, fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>build-with-ai</span>
+                  <a href="https://www.npmjs.com/package/build-with-ai" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#9CA3AF', textDecoration: 'none' }}>
                     npm ↗
                   </a>
                 </div>
-                <code style={{ fontSize: '0.78rem', color: '#F5F5F7', background: 'transparent', padding: 0 }}>npm install -g build-with-ai</code>
+                <code style={{ fontSize: '0.78rem', color: '#E4E4E7', background: 'transparent', padding: 0 }}><span style={{ color: '#34D399' }}>$</span> npm install -g build-with-ai</code>
               </div>
 
-              <div style={{ background: '#000000', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 7, padding: '0.7rem 0.9rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
-                  <span style={{ fontSize: '0.72rem', color: '#38BDF8', fontWeight: 700 }}>AI Model Router</span>
-                  <a href="https://github.com/PicadoLabs/ai-model-router" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#38BDF8', textDecoration: 'none' }}>
+              <div style={{ background: '#07070A', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 8, padding: '0.75rem 0.95rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
+                  <span style={{ fontSize: '0.72rem', color: '#38BDF8', fontWeight: 600, fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>AI Model Router</span>
+                  <a href="https://github.com/PicadoLabs/ai-model-router" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#9CA3AF', textDecoration: 'none' }}>
                     GitHub ↗
                   </a>
                 </div>
-                <code style={{ fontSize: '0.78rem', color: '#F5F5F7', background: 'transparent', padding: 0 }}>pip install model-router-cli</code>
+                <code style={{ fontSize: '0.78rem', color: '#E4E4E7', background: 'transparent', padding: 0 }}><span style={{ color: '#38BDF8' }}>$</span> pip install model-router-cli</code>
               </div>
 
-              <div style={{ background: '#000000', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 7, padding: '0.7rem 0.9rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
-                  <span style={{ fontSize: '0.72rem', color: '#C084FC', fontWeight: 700 }}>Terminal Agent</span>
-                  <a href="https://github.com/PicadoLabs/terminal-agent" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#38BDF8', textDecoration: 'none' }}>
+              <div style={{ background: '#07070A', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 8, padding: '0.75rem 0.95rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
+                  <span style={{ fontSize: '0.72rem', color: '#C084FC', fontWeight: 600, fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>Terminal Agent</span>
+                  <a href="https://github.com/PicadoLabs/terminal-agent" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#9CA3AF', textDecoration: 'none' }}>
                     GitHub ↗
                   </a>
                 </div>
-                <code style={{ fontSize: '0.78rem', color: '#F5F5F7', background: 'transparent', padding: 0 }}>pip install terminal-agent-cli</code>
+                <code style={{ fontSize: '0.78rem', color: '#E4E4E7', background: 'transparent', padding: 0 }}><span style={{ color: '#C084FC' }}>$</span> pip install terminal-agent-cli</code>
               </div>
 
-              <div style={{ background: '#000000', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 7, padding: '0.7rem 0.9rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
-                  <span style={{ fontSize: '0.72rem', color: '#FACC15', fontWeight: 700 }}>AgentBench</span>
-                  <a href="https://github.com/PicadoLabs/agent-bench" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#38BDF8', textDecoration: 'none' }}>
+              <div style={{ background: '#07070A', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: 8, padding: '0.75rem 0.95rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
+                  <span style={{ fontSize: '0.72rem', color: '#FACC15', fontWeight: 600, fontFamily: 'var(--ifm-font-family-monospace, monospace)' }}>AgentBench</span>
+                  <a href="https://github.com/PicadoLabs/agent-bench" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.68rem', color: '#9CA3AF', textDecoration: 'none' }}>
                     GitHub ↗
                   </a>
                 </div>
-                <code style={{ fontSize: '0.78rem', color: '#F5F5F7', background: 'transparent', padding: 0 }}>pip install agentbench-core</code>
+                <code style={{ fontSize: '0.78rem', color: '#E4E4E7', background: 'transparent', padding: 0 }}><span style={{ color: '#FACC15' }}>$</span> pip install agentbench-core</code>
               </div>
             </div>
           </div>

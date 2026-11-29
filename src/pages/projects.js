@@ -107,7 +107,7 @@ const PROJECTS = [
     downloads: '1.4k+ Downloads',
     contributors: '30+ Contributors',
     tagline: 'Zero-API deterministic SDLC CLI for autonomous agent-driven workflow scaffolding and verification.',
-    link: '/build-with-ai',
+    link: '/opensource/picadolabs',
     techStack: ['nodejs', 'typescript', 'docker', 'react'],
     preview: {
       title: 'Zero-API deterministic SDLC CLI',
