@@ -39,9 +39,9 @@ const FILE_SYSTEM = {
   'workspace': { type: 'dir', route: '/workspace', desc: 'Developer Workspace & Central Tools Hub' },
   'portfolio': { type: 'dir', route: '/portfolio', desc: 'Interactive Engineering Portfolio' },
   'projects': { type: 'dir', route: '/projects', desc: 'PicadoLabs Core Systems & Repositories' },
-  'opensource': { type: 'dir', route: '/opensource', desc: 'Open Source Projects & 177+ Merged PRs' },
+  'opensource': { type: 'dir', route: '/opensource', desc: 'Open Source Projects & 194+ Merged PRs' },
   'picadolabs': { type: 'dir', route: '/opensource/picadolabs', desc: 'PicadoLabs Org (7.2k+ Downloads, 42+ Contributors)' },
-  'contribution': { type: 'dir', route: '/contribution', desc: 'Live PR Activity Feed (206 Authored PRs)' },
+  'contribution': { type: 'dir', route: '/contribution', desc: 'Live PR Activity Feed (218 Authored PRs)' },
   'build-with-ai': { type: 'dir', route: '/build-with-ai', desc: 'Zero-API Deterministic SDLC CLI (1.4k+ Downloads)' },
   'dynavec': { type: 'dir', route: '/opensource/dynavec', desc: 'Serverless Hybrid Vector DB (22 Merged PRs)' },
   'whiteboard': { type: 'dir', route: '/workspace/whiteboard', desc: 'Architecture Whiteboard & Visual Canvas' },
@@ -53,12 +53,12 @@ const FILE_SYSTEM = {
 Apache Magpie Committer | Founder @ PicadoLabs
 Building AI agents and developer tools, working on LLM security, and actively contributing to OSS.` },
   'recent-work.txt': { type: 'file', content: `[RECENT WORK & CONTRIBUTIONS]
-• Apache Magpie Committer (The Apache Software Foundation) — 54 Merged PRs
+• Apache Magpie Committer (The Apache Software Foundation) — 65 Merged PRs
   URL: https://github.com/search?q=repo%3Aapache%2Fmagpie+is%3Apr+author%3AKaap10&type=pullrequests
-• Microsoft PyRIT — 34 Merged PRs (AI Red Teaming, SQLi/PathTraversal/XXE/SSTI Scorers)
+• Microsoft PyRIT — 39 Merged PRs (AI Red Teaming, SQLi/PathTraversal/XXE/SSTI Scorers)
 • DynaVec — 22 Merged PRs (Serverless Hybrid Vector DB, ReAct Agents & CI Evals)
 • PicadoLabs — 7.2k+ Downloads & 42+ Contributors across build-with-ai, ai-model-router, terminal-agent & agent-bench
-• Total Verified Open Source Impact: 177+ Merged PRs across 31 Repositories` },
+• Total Verified Open Source Impact: 194+ Merged PRs across 31 Repositories` },
   'skills.json': { type: 'file', content: `{
   "languages": ["Python", "TypeScript", "JavaScript", "Go", "C++", "SQL"],
   "ai_security": ["AI Agents", "LLM Red Teaming", "Thompson Sampling RL", "MCP", "RAG Pipelines"],
@@ -341,7 +341,7 @@ export default function Home() {
           content: [
             { category: 'CORE WORKSPACE & TOOLS (OPENS IN NEW TAB)', items: [
               { name: 'portfolio', route: '/portfolio', desc: 'Open interactive Engineering Portfolio & Work Experience' },
-              { name: 'opensource', route: '/opensource', desc: 'Explore 177+ Merged PRs across 31 Repositories' },
+              { name: 'opensource', route: '/opensource', desc: 'Explore 194+ Merged PRs across 31 Repositories' },
               { name: 'picadolabs', route: '/opensource/picadolabs', desc: 'PicadoLabs Hub (7.2k+ Downloads, 42+ Contributors)' },
               { name: 'projects', route: '/projects', desc: 'PicadoLabs Core Systems (build-with-ai, router, agent, bench)' },
               { name: 'workspace', route: '/workspace', desc: 'Open Developer Workspace & Central Tools Hub' },
@@ -359,7 +359,7 @@ export default function Home() {
               { name: 'recent', desc: 'Show recent work & Apache Magpie Committer stats' }
             ]},
             { category: 'EXTERNAL PROFILES & COMMUNITY', items: [
-              { name: 'apache', route: 'https://github.com/search?q=repo%3Aapache%2Fmagpie+is%3Apr+author%3AKaap10&type=pullrequests', desc: 'View 54 merged PRs in Apache Magpie (Committer)' },
+              { name: 'apache', route: 'https://github.com/search?q=repo%3Aapache%2Fmagpie+is%3Apr+author%3AKaap10&type=pullrequests', desc: 'View 65 merged PRs in Apache Magpie (Committer)' },
               { name: 'github', route: 'https://github.com/Kaap10', desc: 'Open GitHub profile (Kaap10)' },
               { name: 'linkedin', route: 'https://linkedin.com/in/vardhman-gupta', desc: 'Open LinkedIn profile' },
               { name: 'leetcode', route: 'https://leetcode.com/u/kap10/', desc: 'Open LeetCode profile (kap10)' },
@@ -567,12 +567,12 @@ export default function Home() {
                     { name: 'explore whiteboard', route: '/workspace/whiteboard', desc: 'Architecture visual whiteboard & canvas' },
                     { name: 'explore notebook', route: '/workspace/notebook', desc: 'Interactive OneNote & markdown workspace' },
                     { name: 'explore tracker', route: '/workspace/tracker', desc: 'Daily productivity, tasks, and focus timer' },
-                    { name: 'explore opensource', route: '/opensource', desc: 'Open-source packages & 177+ merged PRs' },
+                    { name: 'explore opensource', route: '/opensource', desc: 'Open-source packages & 194+ merged PRs' },
                     { name: 'explore picadolabs', route: '/opensource/picadolabs', desc: 'PicadoLabs Hub (7.2k+ Downloads)' },
                     { name: 'explore build-with-ai', route: '/build-with-ai', desc: 'Zero-API Software Architect CLI Showcase' },
                     { name: 'explore dynavec', route: '/opensource/dynavec', desc: 'Serverless Vector DB contribution showcase' },
                     { name: 'explore blogs', route: 'https://kap10.hashnode.dev/', desc: 'Technical blogs on Hashnode' },
-                    { name: 'explore apache', route: 'https://github.com/search?q=repo%3Aapache%2Fmagpie+is%3Apr+author%3AKaap10&type=pullrequests', desc: '54 merged PRs in Apache Magpie (Committer)' },
+                    { name: 'explore apache', route: 'https://github.com/search?q=repo%3Aapache%2Fmagpie+is%3Apr+author%3AKaap10&type=pullrequests', desc: '65 merged PRs in Apache Magpie (Committer)' },
                     { name: 'explore leetcode', route: 'https://leetcode.com/u/kap10/', desc: 'LeetCode profile & algorithmic problems' }
                   ]
                 }
@@ -915,7 +915,7 @@ export default function Home() {
         openInNewTab(apacheUrl);
         newOutputs.push({
           type: 'success',
-          content: 'Apache Magpie Committer: 54 Merged Pull Requests (177+ total merged across 31 repos).'
+          content: 'Apache Magpie Committer: 65 Merged Pull Requests (194+ total merged across 31 repos).'
         });
         newOutputs.push({ 
           type: 'nav_launch', 

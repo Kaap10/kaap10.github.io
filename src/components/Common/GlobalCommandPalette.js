@@ -50,7 +50,7 @@ const COMMANDS = [
     id: 'nav-opensource',
     section: 'Navigation',
     title: 'Go to Open Source Hub',
-    subtitle: '177+ merged PRs across Apache, Microsoft PyRIT, DynaVec & PicadoLabs',
+    subtitle: '194+ merged PRs across Apache, Microsoft PyRIT, DynaVec & PicadoLabs',
     keywords: ['opensource', 'open source', 'bwa', 'build-with-ai', 'dynavec', 'apache', 'magpie', 'pr', 'github'],
     icon: <GitPullRequest size={16} />,
     path: '/opensource',
@@ -133,8 +133,8 @@ const COMMANDS = [
     id: 'exp-opensource',
     section: 'Experience',
     title: 'Open Source Contributor',
-    subtitle: 'Aug 2026 – Present · Apache Magpie (54 PRs), PyRIT (34 PRs), DynaVec (22 PRs)',
-    keywords: ['opensource', 'open source', 'contributor', 'collaborator', 'apache', 'magpie', 'microsoft', 'pyrit', 'dynavec', 'experience', '177 prs'],
+    subtitle: 'Aug 2026 – Present · Apache Magpie (65 PRs), PyRIT (39 PRs), DynaVec (22 PRs)',
+    keywords: ['opensource', 'open source', 'contributor', 'collaborator', 'apache', 'magpie', 'microsoft', 'pyrit', 'dynavec', 'experience', '194 prs'],
     icon: <GitPullRequest size={16} />,
     path: '/portfolio#experience-opensource',
   },
@@ -161,36 +161,36 @@ const COMMANDS = [
   {
     id: 'oss-feed',
     section: 'Open Source',
-    title: 'Open Source Hub: 177+ Merged Pull Requests',
+    title: 'Open Source Hub: 194+ Merged Pull Requests',
     subtitle: 'Full interactive feed across 31 repositories (Apache, Microsoft, DynaVec, PicadoLabs)',
-    keywords: ['opensource', 'open source', 'prs', 'merged', 'github', 'feed', '177 prs', '206 prs', 'contributions'],
+    keywords: ['opensource', 'open source', 'prs', 'merged', 'github', 'feed', '194 prs', '218 prs', 'contributions'],
     icon: <GitPullRequest size={16} />,
     path: '/opensource',
   },
   {
     id: 'oss-live-feed',
     section: 'Open Source',
-    title: 'Live PR Activity Feed (206 Authored PRs)',
+    title: 'Live PR Activity Feed (218 Authored PRs)',
     subtitle: 'Filterable list of all merged, open, and closed pull requests',
-    keywords: ['pr feed', 'contributions', 'activity', 'pull requests', '206'],
+    keywords: ['pr feed', 'contributions', 'activity', 'pull requests', '218'],
     icon: <Activity size={16} />,
     path: '/contribution',
   },
   {
     id: 'oss-magpie',
     section: 'Open Source',
-    title: 'Apache Magpie (Committer): 54 Merged PRs',
+    title: 'Apache Magpie (Committer): 65 Merged PRs',
     subtitle: 'Security triage queue, multi-agent review comparison, RFC-AI-0004 & agent-iso',
-    keywords: ['apache', 'magpie', 'committer', 'copilot', 'aider', 'goose', 'mcp', 'hitl', 'agent', '54 prs'],
+    keywords: ['apache', 'magpie', 'committer', 'copilot', 'aider', 'goose', 'mcp', 'hitl', 'agent', '65 prs'],
     icon: <Shield size={16} />,
     path: '/opensource/magpie',
   },
   {
     id: 'oss-pyrit',
     section: 'Open Source',
-    title: 'Microsoft PyRIT: 34 Merged PRs',
+    title: 'Microsoft PyRIT: 39 Merged PRs',
     subtitle: 'AI Red Teaming, SQLi/PathTraversal/XXE/SSTI scorers & GCG adversarial pipeline',
-    keywords: ['microsoft', 'pyrit', 'gcg', 'jailbreak', 'red team', 'sqli', 'xxe', 'ssti', '34 prs'],
+    keywords: ['microsoft', 'pyrit', 'gcg', 'jailbreak', 'red team', 'sqli', 'xxe', 'ssti', '39 prs'],
     icon: <Zap size={16} />,
     path: '/opensource/pyrit',
   },
@@ -874,7 +874,7 @@ export default function GlobalCommandPalette() {
             ref={inputRef}
             type="text"
             className={styles.paletteInput}
-            placeholder="Search experience, 206 PRs (#2295), projects, or hit Tab..."
+            placeholder="Search experience, 218 PRs (#2295), projects, or hit Tab..."
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);

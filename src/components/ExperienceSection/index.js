@@ -182,7 +182,7 @@ export default function ExperienceSection() {
                   <img src="/img/apachelogo.png" alt="" width={15} height={15} style={{ objectFit: 'contain' }} />
                   <span>Apache Magpie (Committer)</span>
                 </span>
-                <span className={styles.subItemCount}>54 Merged PRs</span>
+                <span className={styles.subItemCount}>65 Merged PRs</span>
               </a>
 
               <a 
@@ -195,7 +195,7 @@ export default function ExperienceSection() {
                   <img src="/img/mslogo.png" alt="" width={14} height={14} style={{ objectFit: 'contain' }} />
                   <span>Microsoft PyRIT (Contributor)</span>
                 </span>
-                <span className={styles.subItemCount}>34 Merged PRs</span>
+                <span className={styles.subItemCount}>39 Merged PRs</span>
               </a>
 
               <a 
@@ -213,7 +213,7 @@ export default function ExperienceSection() {
             </div>
 
             <p className={styles.description} style={{ marginTop: '0.45rem' }}>
-              Engineered security evaluators, ReAct agent primitives, real-time async streaming pipelines, and review finding parsers across 177+ total merged pull requests.
+              Engineered security evaluators, ReAct agent primitives, real-time async streaming pipelines, and review finding parsers across 194+ total merged pull requests.
             </p>
 
             <div className={styles.subListFooter}>
