@@ -73,8 +73,8 @@ LINKEDIN="https://linkedin.com/in/vardhman-gupta"
 LEETCODE="https://leetcode.com/u/kap10/"
 BLOG="https://kap10.hashnode.dev/"
 STATUS="Open to high-impact engineering opportunities & open source collaboration."` },
-  'resume.pdf': { type: 'file', content: `[RESUME] Detailed experience and credentials available in the Portfolio section.
-Run 'portfolio' or 'cd portfolio' to explore complete work experience, projects, and OSS impact.` }
+  'resume.pdf': { type: 'file', content: `[RESUME] Direct PDF available at /resume.
+Run 'resume' or 'open resume' to open resume.pdf directly.` }
 };
 
 const SUGGESTIONS = [
@@ -355,7 +355,7 @@ export default function Home() {
               { name: 'focus [25|50]', desc: 'Start a Pomodoro focus timer session & launch Capsule widget' },
               { name: 'palette', desc: 'Open Global Command Palette (Ctrl+K / Cmd+K)' },
               { name: 'scratchpad', desc: 'Open Global Markdown Scratchpad drawer (Ctrl+J)' },
-              { name: 'resume', route: '/portfolio', desc: 'View complete resume and engineering credentials' },
+              { name: 'resume', route: '/resume', desc: 'Open Resume PDF directly (/resume)' },
               { name: 'recent', desc: 'Show recent work & Apache Magpie Committer stats' }
             ]},
             { category: 'EXTERNAL PROFILES & COMMUNITY', items: [
@@ -515,7 +515,7 @@ export default function Home() {
       case 'resume':
       case 'cv':
       case 'resume.pdf':
-        navigateTo('/portfolio', 'Resume & Experience');
+        navigateTo('/resume', 'Resume (PDF)');
         break;
 
       case 'about':
@@ -618,7 +618,7 @@ export default function Home() {
           } else if (target === 'contact' || target === 'contact.sh' || target === './contact.sh') {
             newOutputs.push({ type: 'file_content', content: FILE_SYSTEM['contact.sh'].content });
           } else if (target === 'resume' || target === 'resume.pdf' || target === 'cv') {
-            navigateTo('/portfolio', 'Resume & Experience');
+            navigateTo('/resume', 'Resume (PDF)');
           } else if (target === 'scratchpad' || target === 'notes' || target === 'memo') {
             if (typeof window !== 'undefined') {
               window.dispatchEvent(new CustomEvent('scratchpad:open'));

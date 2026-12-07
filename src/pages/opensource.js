@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import { 
+  ArrowLeft,
   ArrowRight,
   ArrowUpRight,
   GitPullRequest,
@@ -375,6 +376,27 @@ export default function OpenSourcePage() {
         <div className={styles.contentWrapper}>
           {/* Header */}
           <header className={styles.pageHeader}>
+            <Link
+              to="/portfolio"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                fontSize: '0.76rem',
+                fontWeight: 600,
+                fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)",
+                color: '#A1A1AA',
+                background: '#0A0A0E',
+                border: '1px solid rgba(255, 255, 255, 0.08)',
+                padding: '0.28rem 0.75rem',
+                borderRadius: '9999px',
+                textDecoration: 'none',
+                marginBottom: '0.25rem',
+              }}
+            >
+              <ArrowLeft size={12} />
+              <span>Portfolio</span>
+            </Link>
             <h1 className={styles.pageTitle}>Open Source</h1>
 
             <div className={styles.statsBadgeRow}>

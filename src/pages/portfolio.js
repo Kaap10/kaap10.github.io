@@ -28,16 +28,44 @@ export default function PortfolioPage() {
         </div>
 
         <div className={styles.contentWrapper}>
-          {/* Hero Section */}
+          {/* Hero Section — Profile Header */}
           <section className={styles.heroSection}>
-            <h1 className={styles.heroTitle}>
-              Vardhman Gupta
-            </h1>
+            <div className={styles.profileBanner} aria-hidden="true" />
 
-            <p className={styles.heroHeadline}>
-              <span className={styles.promptSymbol}>&gt;</span>
-              I build <span className={styles.tagHighlight}>AI agents</span> and <span className={styles.tagHighlight}>developer tools</span>, work on <span className={styles.tagHighlight}>LLM security</span>, and actively contribute to <span className={styles.tagHighlight}>OSS</span>
-            </p>
+            <div className={styles.profileBody}>
+              <div className={styles.avatarOverlapWrap}>
+                <img
+                  src="/img/avatar.jpg"
+                  alt="Vardhman Gupta"
+                  className={styles.heroAvatar}
+                />
+              </div>
+
+              <div className={styles.profileNameRow}>
+                <h1 className={styles.heroTitle}>Vardhman Gupta</h1>
+                <span className={styles.profileHandle}>(Kap10)</span>
+              </div>
+
+              <p className={styles.heroHeadline}>
+                I build <span className={styles.tagHighlight}>AI agents</span>, <span className={styles.tagHighlight}>developer tools</span>, work on <span className={styles.tagHighlight}>LLM security</span> and actively contribute to <span className={styles.tagHighlight}>OSS</span>.
+              </p>
+
+              <ul className={styles.profileBullets}>
+                <li>
+                  <a href="https://github.com/apache/magpie" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>Apache Magpie</a> Committer &amp; active OSS contributor (<strong style={{ color: '#FFFFFF' }}>190+</strong> merged PRs across OSS).
+                </li>
+                <li>
+                  Currently building <Link to="/opensource/picadolabs" className={styles.inlineLink}>PicadoLabs</Link> (<strong style={{ color: '#FFFFFF' }}>7.2k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>42+</strong> contributors).
+                </li>
+              </ul>
+
+              <div className={styles.socialTextRow}>
+                <a href="https://github.com/Kaap10" target="_blank" rel="noopener noreferrer" className={styles.socialTextLink}>GitHub</a>
+                <a href="https://linkedin.com/in/vardhman-gupta" target="_blank" rel="noopener noreferrer" className={styles.socialTextLink}>LinkedIn</a>
+                <a href="https://leetcode.com/u/kap10/" target="_blank" rel="noopener noreferrer" className={styles.socialTextLink}>LeetCode</a>
+                <a href="mailto:vardhmangupta2004@gmail.com" className={styles.socialTextLink}>Email</a>
+              </div>
+            </div>
 
             {/* Action Buttons */}
             <div className={styles.heroActionsContainer}>
@@ -91,11 +119,11 @@ export default function PortfolioPage() {
                 </Link>
               </div>
 
-              {/* Row 3: DevworkSpace */}
+              {/* Row 3: Resume */}
               <div className={styles.heroActionRow}>
-                <Link to="/workspace" className={styles.heroLink}>
-                  <Layers size={15} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
-                  <span>DevworkSpace</span>
+                <Link to="/resume" className={styles.heroLink}>
+                  <BookOpen size={15} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
+                  <span>Resume</span>
                   <ArrowRight size={14} />
                 </Link>
               </div>

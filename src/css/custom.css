@@ -228,6 +228,11 @@ html.is-home-page .footer {
   box-shadow: 0 10px 30px -6px rgba(0, 0, 0, 0.06) !important;
 }
 
+/* Temporarily hide global header navbar; remove this block to restore */
+.navbar {
+  display: none !important;
+}
+
 .navbar__inner {
   display: flex;
   align-items: center;
@@ -392,7 +397,12 @@ html.is-home-page .footer {
     transform: none !important;
   }
 
-  .navbar__inner {
+  /* Temporarily hide global header navbar; remove this block to restore */
+.navbar {
+  display: none !important;
+}
+
+.navbar__inner {
     justify-content: space-between !important;
     width: 100% !important;
   }
@@ -548,7 +558,12 @@ html.is-blog-page[data-theme='light'] .navbar {
 }
 
 html.plugin-docs .navbar__inner,
-html.is-blog-page .navbar__inner {
+html.is-blog-page /* Temporarily hide global header navbar; remove this block to restore */
+.navbar {
+  display: none !important;
+}
+
+.navbar__inner {
   max-width: 1400px !important;
   margin: 0 auto !important;
   width: 100% !important;

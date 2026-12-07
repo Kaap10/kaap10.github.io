@@ -157,6 +157,8 @@
   position: relative;
   overflow: hidden;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  content-visibility: auto;
+  contain-intrinsic-size: 320px;
 }
 
 .card:hover {
@@ -192,7 +194,6 @@
   align-items: center;
   justify-content: center;
   z-index: 10;
-  backdrop-filter: blur(8px);
 }
 
 .pinIcon {

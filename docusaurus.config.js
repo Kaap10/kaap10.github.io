@@ -140,7 +140,6 @@ const config = {
           { to: '/opensource', label: 'Open Source', position: 'left' },
           { to: '/projects', label: 'Projects', position: 'left' },
           { to: '/blogs/intro', label: 'Blogs', position: 'left' },
-          { to: '/workspace', label: 'DevWorkspace', position: 'left' },
           { type: 'search', position: 'right' },
           {
             href: 'https://github.com/kaap10',

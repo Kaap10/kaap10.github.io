@@ -57,51 +57,146 @@
 .heroSection {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 0 0 0.25rem;
+  align-items: flex-start;
+  text-align: left;
+  padding: 0 0 0.5rem;
   width: 100%;
+}
+
+.profileBanner {
+  width: 100%;
+  height: 190px;
+  border-radius: 14px;
+  background-color: #050507;
+  background-image: url('/img/banner.png');
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.profileBody {
+  width: 100%;
+  padding: 0 0.35rem;
+}
+
+.avatarOverlapWrap {
+  margin-top: -48px;
+  margin-bottom: 0.9rem;
+  position: relative;
+  z-index: 2;
+}
+
+.heroAvatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 4px solid #000000;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+  display: block;
+}
+
+.profileNameRow {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 0.65rem;
 }
 
 .heroTitle {
-  font-size: 3.4rem;
+  font-size: 2.35rem;
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.05;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
   color: var(--vg-text, #F5F5F7);
-  margin: 0 0 0.65rem 0;
-  text-align: center;
+  margin: 0;
+}
+
+.profileHandle {
+  font-family: 'JetBrains Mono', var(--ifm-font-family-monospace, monospace);
+  font-size: 1.05rem;
+  color: #71717A;
+  font-weight: 400;
 }
 
 .heroHeadline {
-  font-family: 'JetBrains Mono', var(--ifm-font-family-monospace, monospace);
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: 400;
-  line-height: 1.5;
-  letter-spacing: -0.015em;
-  color: #94A3B8;
-  margin: 0 auto 1.85rem auto;
-  width: 100%;
-  max-width: 100%;
-  text-align: center;
-}
-
-.promptSymbol {
-  color: #38BDF8;
-  font-weight: 700;
-  margin-right: 0.45rem;
-  user-select: none;
+  line-height: 1.55;
+  color: #D4D4D8;
+  margin: 0 0 0.9rem 0;
+  max-width: 660px;
 }
 
 .tagHighlight {
-  color: #F8FAFC;
+  color: #FFFFFF;
   font-weight: 600;
+}
+
+.profileBullets {
+  list-style: none;
+  margin: 0 0 1.1rem 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.profileBullets li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #9CA3AF;
+}
+
+.profileBullets li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: #52525B;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.inlineLink {
+  color: #F4F4F5 !important;
+  font-weight: 600;
+  text-decoration: underline !important;
+  text-decoration-color: rgba(255, 255, 255, 0.25) !important;
+  text-underline-offset: 3px;
+}
+
+.inlineLink:hover {
+  color: #38BDF8 !important;
+  text-decoration-color: #38BDF8 !important;
+}
+
+.socialTextRow {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  margin-bottom: 1.5rem;
+}
+
+.socialTextLink {
+  font-family: 'JetBrains Mono', var(--ifm-font-family-monospace, monospace);
+  font-size: 0.88rem;
+  color: #A1A1AA !important;
+  text-decoration: none !important;
+  transition: color 0.15s ease;
+}
+
+.socialTextLink:hover {
+  color: #FFFFFF !important;
 }
 
 .heroActionsContainer {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.75rem;
   width: 100%;
 }
@@ -109,7 +204,7 @@
 .heroActionRow {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.75rem;
   flex-wrap: wrap;
   width: 100%;
@@ -144,8 +239,8 @@
   gap: 0.55rem;
   padding: 0.62rem 1.25rem;
   border-radius: var(--vg-radius-sm, 6px);
-  background-color: #0E0E12;
-  border: 1px solid rgba(255, 77, 79, 0.32);
+  background-color: #0A0A0D;
+  border: 1px solid rgba(16, 185, 129, 0.35);
   color: #FFFFFF !important;
   font-size: 0.88rem;
   font-weight: 600;
@@ -155,8 +250,8 @@
 }
 
 .picadoHeroLink:hover {
-  background-color: #14141A;
-  border-color: rgba(255, 77, 79, 0.65);
+  background-color: #111614;
+  border-color: rgba(52, 211, 153, 0.7);
   transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
   color: #FFFFFF !important;
@@ -178,9 +273,9 @@
   font-family: var(--ifm-font-family-monospace, 'JetBrains Mono', monospace);
   padding: 0.1rem 0.42rem;
   border-radius: 4px;
-  background: rgba(255, 77, 79, 0.12);
-  color: #FF7875;
-  border: 1px solid rgba(255, 77, 79, 0.25);
+  background: rgba(16, 185, 129, 0.12);
+  color: #34D399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   line-height: 1.2;
@@ -188,7 +283,7 @@
 
 .picadoArrow {
   transition: transform 0.2s ease;
-  color: #FF7875;
+  color: #34D399;
 }
 
 .picadoHeroLink:hover .picadoArrow {
@@ -373,14 +468,26 @@
     padding-top: 0.5rem;
   }
 
+  .profileBanner {
+    height: 120px;
+  }
+
+  .avatarOverlapWrap {
+    margin-top: -40px;
+  }
+
+  .heroAvatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+  }
+
   .heroTitle {
-    font-size: clamp(2.1rem, 8vw, 2.6rem);
+    font-size: 1.85rem;
   }
 
   .heroHeadline {
-    font-size: 0.82rem;
-    white-space: normal;
-    margin-bottom: 1.35rem;
+    font-size: 0.92rem;
   }
 
   .heroActionsContainer {
@@ -420,6 +527,17 @@
 }
 
 @media (max-width: 420px) {
+  .heroIdentityRow {
+    gap: 0.65rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .heroAvatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+  }
+
   .heroTitle {
     font-size: 1.95rem;
   }
