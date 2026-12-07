@@ -5,6 +5,8 @@ import HoverBorderGradient from '../components/HoverBorderGradient';
 import MagneticButton from '../components/MagneticButton';
 import GitHubHeatmap from '../components/GitHubHeatmap';
 import CanvasText from '../components/CanvasText';
+import EncryptedText from '../components/EncryptedText';
+import LayoutTextFlip from '../components/LayoutTextFlip';
 import { 
   ArrowRight, 
   ArrowUpRight, 
@@ -34,6 +36,9 @@ export default function PortfolioPage() {
         <div className={styles.contentWrapper}>
           {/* Hero Section — Profile Header */}
           <section className={styles.heroSection}>
+            <p style={{ margin: '0 0 0.9rem 0', fontSize: '0.95rem', fontWeight: 500, letterSpacing: '0.01em' }}>
+              <EncryptedText text="Welcome to Portfolio :)" revealDelayMs={50} />
+            </p>
             <div className={styles.profileBanner} aria-hidden="true" />
 
             <div className={styles.profileBody}>
@@ -52,9 +57,15 @@ export default function PortfolioPage() {
                 <span className={styles.profileHandle}>(Kap10)</span>
               </div>
 
-              <p className={styles.heroHeadline}>
-                I build <span className={styles.tagHighlight}>AI agents</span>, <span className={styles.tagHighlight}>developer tools</span>, work on <span className={styles.tagHighlight}>LLM security</span> and actively contribute to <span className={styles.tagHighlight}>OSS</span>.
-              </p>
+              <LayoutTextFlip
+                text="> I "
+                words={[
+                  'build AI Agents',
+                  'build Developer Tools',
+                  'work on LLM security',
+                  'actively contribute to OSS',
+                ]}
+              />
 
               <ul className={styles.profileBullets}>
                 <li>
