@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import VardhmanFooter from '@site/src/components/Common/VardhmanFooter';
 import { 
   ArrowLeft,
   ArrowUpRight, 
@@ -719,6 +720,7 @@ export default function PicadoLabsPage() {
             })}
           </div>
 
+          <VardhmanFooter />
         </div>
       </main>
     </Layout>

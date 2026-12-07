@@ -1,6 +1,10 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import HoverBorderGradient from '../components/HoverBorderGradient';
+import MagneticButton from '../components/MagneticButton';
+import GitHubHeatmap from '../components/GitHubHeatmap';
+import CanvasText from '../components/CanvasText';
 import { 
   ArrowRight, 
   ArrowUpRight, 
@@ -42,7 +46,9 @@ export default function PortfolioPage() {
               </div>
 
               <div className={styles.profileNameRow}>
-                <h1 className={styles.heroTitle}>Vardhman Gupta</h1>
+                <h1 className={styles.heroTitle}>
+                  <CanvasText text="Vardhman Gupta" lineGap={4} animationDuration={20} />
+                </h1>
                 <span className={styles.profileHandle}>(Kap10)</span>
               </div>
 
@@ -52,7 +58,10 @@ export default function PortfolioPage() {
 
               <ul className={styles.profileBullets}>
                 <li>
-                  <a href="https://github.com/apache/magpie" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>Apache Magpie</a> Committer &amp; active OSS contributor (<strong style={{ color: '#FFFFFF' }}>190+</strong> merged PRs across OSS).
+                  <a href="https://github.com/apache/magpie" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>Apache Magpie</a> Committer.
+                </li>
+                <li>
+                  <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>190+</Link> merged PRs across OSS.
                 </li>
                 <li>
                   Currently building <Link to="/opensource/picadolabs" className={styles.inlineLink}>PicadoLabs</Link> (<strong style={{ color: '#FFFFFF' }}>7.2k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>42+</strong> contributors).
@@ -69,9 +78,9 @@ export default function PortfolioPage() {
 
             {/* Action Buttons */}
             <div className={styles.heroActionsContainer}>
-              {/* Row 1: Picado Labs | Open Source */}
+              {/* Row 1: Picado Labs */}
               <div className={styles.heroActionRow}>
-                <Link to="/opensource/picadolabs" className={styles.picadoHeroLink}>
+                <HoverBorderGradient to="/opensource/picadolabs">
                   <div className={styles.picadoLogoWrap}>
                     <img 
                       src="/img/picadolabs.png" 
@@ -84,48 +93,58 @@ export default function PortfolioPage() {
                   <span className={styles.picadoText}>Picado Labs</span>
                   <span className={styles.picadoBadge}>7.2k+</span>
                   <ArrowRight size={14} className={styles.picadoArrow} />
-                </Link>
-
-                <Link to="/opensource" className={styles.primaryHeroLink}>
-                  <GitPullRequest size={15} />
-                  <span>Open Source</span>
-                  <ArrowRight size={15} />
-                </Link>
+                </HoverBorderGradient>
               </div>
 
-              {/* Row 2: Projects | Blogs | Terminal */}
+              {/* Row 2: Open Source | Projects | Technical blogs */}
               <div className={styles.heroActionRow}>
-                <Link to="/projects" className={styles.heroLink}>
-                  <Code2 size={15} style={{ color: '#38BDF8' }} />
-                  <span>Projects</span>
-                  <ArrowRight size={14} />
-                </Link>
+                <MagneticButton>
+                  <Link to="/opensource" className={styles.heroLink}>
+                    <GitPullRequest size={15} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
+                    <span>Open Source</span>
+                    <ArrowRight size={14} />
+                  </Link>
+                </MagneticButton>
 
-                <a
-                  href="https://kap10.hashnode.dev/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.heroLink}
-                >
-                  <BookOpen size={15} style={{ color: '#3B82F6' }} />
-                  <span>Technical blogs</span>
-                  <ArrowUpRight size={14} />
-                </a>
+                <MagneticButton>
+                  <Link to="/projects" className={styles.heroLink}>
+                    <Code2 size={15} style={{ color: '#38BDF8' }} />
+                    <span>Projects</span>
+                    <ArrowRight size={14} />
+                  </Link>
+                </MagneticButton>
 
-                <Link to="/" className={styles.heroLink}>
-                  <Terminal size={15} style={{ color: '#22C55E' }} />
-                  <span>Terminal</span>
-                  <ArrowRight size={14} />
-                </Link>
+                <MagneticButton>
+                  <a
+                    href="https://kap10.hashnode.dev/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.heroLink}
+                  >
+                    <BookOpen size={15} style={{ color: '#3B82F6' }} />
+                    <span>Technical blogs</span>
+                    <ArrowUpRight size={14} />
+                  </a>
+                </MagneticButton>
               </div>
 
-              {/* Row 3: Resume */}
+              {/* Row 3: Resume | Terminal */}
               <div className={styles.heroActionRow}>
-                <Link to="/resume" className={styles.heroLink}>
-                  <BookOpen size={15} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
-                  <span>Resume</span>
-                  <ArrowRight size={14} />
-                </Link>
+                <MagneticButton>
+                  <Link to="/resume" className={styles.heroLink}>
+                    <BookOpen size={15} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
+                    <span>Resume</span>
+                    <ArrowRight size={14} />
+                  </Link>
+                </MagneticButton>
+
+                <MagneticButton>
+                  <Link to="/" className={styles.heroLink}>
+                    <Terminal size={15} style={{ color: '#22C55E' }} />
+                    <span>Terminal</span>
+                    <ArrowRight size={14} />
+                  </Link>
+                </MagneticButton>
               </div>
             </div>
 
@@ -147,6 +166,11 @@ export default function PortfolioPage() {
           {/* Work Experience Section */}
           <section className={styles.githubSection}>
             <ExperienceSection />
+          </section>
+
+          {/* GitHub Contributions Heatmap (Last 4 Months, Auto-Updated) */}
+          <section className={styles.githubSection}>
+            <GitHubHeatmap username="Kaap10" months={4} />
           </section>
 
           {/* Typographic Footer Branding */}

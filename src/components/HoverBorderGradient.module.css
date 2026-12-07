@@ -1,0 +1,80 @@
+@keyframes borderSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.outer {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding: 1.5px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.12);
+  text-decoration: none;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.outer:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.glowSpin {
+  position: absolute;
+  width: 220%;
+  height: 220%;
+  top: -60%;
+  left: -60%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 240deg,
+    rgba(255, 255, 255, 0.85) 300deg,
+    transparent 360deg
+  );
+  animation: borderSpin 3.5s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glowHover {
+  position: absolute;
+  inset: -1px;
+  border-radius: 9999px;
+  background: radial-gradient(75% 181.16% at 50% 50%, #3275f8 0%, rgba(50, 117, 248, 0.35) 55%, transparent 100%);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.3s ease;
+}
+
+.outer:hover .glowSpin {
+  opacity: 0.25;
+}
+
+.outer:hover .glowHover {
+  opacity: 1;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: #000000;
+  color: #ffffff;
+  border-radius: 9999px;
+  padding: 0.58rem 1.15rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+}

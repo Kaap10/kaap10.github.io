@@ -1,0 +1,84 @@
+.footerBranding {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4.5rem 0 2rem;
+  margin-top: 2.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: visible;
+}
+
+.wordmarkContainer {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  font-family: 'Instrument Serif', 'Playfair Display', 'Newsreader', 'Times New Roman', 'Georgia', serif;
+  font-size: clamp(3.6rem, 13vw, 8.5rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  user-select: none;
+  cursor: default;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.wordmarkContainer:hover {
+  transform: scale(1.02);
+}
+
+.outlineText {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.5);
+  transition: -webkit-text-stroke 0.2s ease;
+}
+
+.wordmarkContainer:hover .outlineText {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.8);
+}
+
+.solidTextWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.solidText {
+  color: #FFFFFF;
+  font-weight: 700;
+  text-shadow: 0 0 35px rgba(255, 255, 255, 0.25);
+}
+
+.accentTriangle {
+  position: absolute;
+  top: 10%;
+  left: -2px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 14px solid #38BDF8;
+  transform: rotate(-30deg);
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.8));
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+.wordmarkContainer:hover .accentTriangle {
+  transform: rotate(-15deg) scale(1.1);
+}
+
+@media (max-width: 640px) {
+  .footerBranding {
+    padding: 3rem 0 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .accentTriangle {
+    border-left-width: 5px;
+    border-right-width: 5px;
+    border-bottom-width: 9px;
+    top: 12%;
+  }
+}

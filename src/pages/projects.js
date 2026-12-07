@@ -1,6 +1,8 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import VardhmanFooter from '@site/src/components/Common/VardhmanFooter';
+import MagneticButton from '@site/src/components/MagneticButton';
 import { 
   ArrowLeft,
   ArrowUpRight,
@@ -269,27 +271,32 @@ export default function ProjectsPage() {
         <div className={styles.contentWrapper}>
           {/* Header */}
           <header className={styles.pageHeader}>
-            <Link
-              to="/portfolio"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '0.35rem',
-                fontSize: '0.76rem',
-                fontWeight: 600,
-                fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)",
-                color: '#A1A1AA',
-                background: '#0A0A0E',
-                border: '1px solid rgba(255, 255, 255, 0.08)',
-                padding: '0.28rem 0.75rem',
-                borderRadius: '9999px',
-                textDecoration: 'none',
-                marginBottom: '0.25rem',
-              }}
-            >
-              <ArrowLeft size={12} />
-              <span>Portfolio</span>
-            </Link>
+            <div style={{ width: '100%', display: 'flex', justifyContent: 'flex-start' }}>
+              <MagneticButton>
+                <Link
+                  to="/portfolio"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.35rem',
+                  fontSize: '0.78rem',
+                  fontWeight: 600,
+                  fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)",
+                  color: '#FFFFFF',
+                  background: 'linear-gradient(to bottom, #3b82f6, #1d4ed8)',
+                  border: '1px solid rgba(255, 255, 255, 0.2)',
+                  boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 0 0 1px rgba(59, 130, 246, 0.45)',
+                  padding: '0.35rem 0.85rem',
+                  borderRadius: '0.5rem',
+                  textDecoration: 'none',
+                  marginBottom: '0.25rem',
+                }}
+              >
+                <ArrowLeft size={12} />
+                <span>Portfolio</span>
+              </Link>
+              </MagneticButton>
+            </div>
             <h1 className={styles.pageTitle}>Projects</h1>
             <p className={styles.pageSubtitle}>
               Production-oriented systems, autonomous AI agents, and full-stack platforms built around real engineering challenges.
@@ -380,6 +387,7 @@ export default function ProjectsPage() {
               </div>
             ))}
           </div>
+          <VardhmanFooter />
         </div>
       </main>
     </Layout>
