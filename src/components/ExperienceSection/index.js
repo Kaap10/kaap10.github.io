@@ -13,6 +13,7 @@ import {
   ShieldCheck
 } from 'lucide-react';
 import styles from './styles.module.css';
+import PointerHighlight from '@site/src/components/PointerHighlight';
 
 export default function ExperienceSection() {
   return (
@@ -21,7 +22,10 @@ export default function ExperienceSection() {
       <div className={styles.header}>
         <div className={styles.titleWrap}>
           <h2 className={styles.title}>
-            Work <span className={styles.highlightBlue}>Experience</span>
+            Work{' '}
+            <PointerHighlight>
+              <span>Experience</span>
+            </PointerHighlight>
           </h2>
         </div>
       </div>

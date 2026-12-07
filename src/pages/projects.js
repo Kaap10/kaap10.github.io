@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import VardhmanFooter from '@site/src/components/Common/VardhmanFooter';
 import MagneticButton from '@site/src/components/MagneticButton';
+import SnowfallCanvas from '@site/src/components/SnowfallCanvas';
 import { 
   ArrowLeft,
   ArrowUpRight,
@@ -265,6 +266,7 @@ export default function ProjectsPage() {
       noFooter
     >
       <main className={styles.pageContainer}>
+        <SnowfallCanvas count={45} />
         {/* Subtle Matte Grid Backdrop */}
         <div className={styles.bgGlowWrapper} aria-hidden="true" />
 

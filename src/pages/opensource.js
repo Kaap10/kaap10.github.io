@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import VardhmanFooter from '@site/src/components/Common/VardhmanFooter';
 import MagneticButton from '@site/src/components/MagneticButton';
+import SnowfallCanvas from '@site/src/components/SnowfallCanvas';
 import { 
   ArrowLeft,
   ArrowRight,
@@ -89,7 +90,7 @@ const OSS_PROJECTS = [
     id: 'dynavec',
     name: 'DynaVec',
     org: 'codeforstartups',
-    role: 'Collaborator',
+    role: 'Maintainer',
     roleType: 'collaborator',
     category: 'database',
     repoMatcher: (repo) => repo.toLowerCase() === 'codeforstartups/dynavec',
@@ -143,7 +144,7 @@ const OSS_PROJECTS = [
     id: 'sqlite-graph-memory',
     name: 'SQLite Graph Memory',
     org: 'tonydzi',
-    role: 'Collaborator',
+    role: 'Maintainer',
     roleType: 'collaborator',
     category: 'database',
     repoMatcher: (repo) => repo.toLowerCase() === 'tonydzi/sqlite-graph-memory',
@@ -372,6 +373,7 @@ export default function OpenSourcePage() {
       noFooter
     >
       <main className={styles.pageContainer}>
+        <SnowfallCanvas count={45} />
         {/* Subtle Matte Grid Backdrop */}
         <div className={styles.bgGlowWrapper} aria-hidden="true" />
 
@@ -461,7 +463,14 @@ export default function OpenSourcePage() {
                     <div className={styles.projectInfo}>
                       <div className={styles.logoWrap}>
                         {project.logoType === 'img' ? (
-                          <img src={project.logoSrc} alt="" className={styles.logoImg} />
+                          <img
+                            src={project.logoSrc}
+                            alt={project.name}
+                            width={24}
+                            height={24}
+                            decoding="async"
+                            className={styles.logoImg}
+                          />
                         ) : (
                           (() => {
                             const match = project.githubUrl?.match(/(?:org|repo)%3A([^+%&]+)/i);
@@ -470,6 +479,9 @@ export default function OpenSourcePage() {
                               <img
                                 src={`https://github.com/${owner}.png?size=64`}
                                 alt={project.name}
+                                width={24}
+                                height={24}
+                                decoding="async"
                                 className={styles.logoImg}
                                 loading="lazy"
                               />

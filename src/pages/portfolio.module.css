@@ -4,7 +4,7 @@
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  padding: 5.5rem 1.5rem 4rem;
+  padding: 2.25rem 1.5rem 4rem;
   background-color: var(--vg-bg, #000000);
   position: relative;
   overflow: hidden;
@@ -20,7 +20,7 @@
   flex-direction: column;
   align-items: center;
   margin: auto 0;
-  padding: 1.5rem 2.5rem 0;
+  padding: 0.5rem 2.5rem 0;
   border-left: 1px solid rgba(255, 255, 255, 0.16);
   border-right: 1px solid rgba(255, 255, 255, 0.16);
   box-sizing: border-box;
@@ -409,9 +409,7 @@
    ========================================================================== */
 
 .githubSection {
-  margin-top: 2rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--vg-border, rgba(255, 255, 255, 0.08));
+  margin-top: 1.25rem;
   display: flex;
   flex-direction: column;
   gap: 2.25rem;

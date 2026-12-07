@@ -1,12 +1,14 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import HoverBorderGradient from '../components/HoverBorderGradient';
 import MagneticButton from '../components/MagneticButton';
 import GitHubHeatmap from '../components/GitHubHeatmap';
 import CanvasText from '../components/CanvasText';
 import EncryptedText from '../components/EncryptedText';
 import LayoutTextFlip from '../components/LayoutTextFlip';
+import SnowfallCanvas from '../components/SnowfallCanvas';
 import { 
   ArrowRight, 
   ArrowUpRight, 
@@ -27,7 +29,92 @@ export default function PortfolioPage() {
       description="Portfolio of Vardhman Gupta — I build AI agents and developer tools, work on LLM security, and actively contribute to OSS."
       noFooter
     >
+      <Head>
+        <link rel="preload" as="image" href="/img/banner.png" fetchPriority="high" />
+        <link rel="canonical" href="https://kaap10.github.io/portfolio" />
+        <meta
+          name="keywords"
+          content="Vardhman Gupta, Kaap10, AI Agents, LLM Security, Developer Tools, Open Source, Apache Magpie, Picado Labs, Software Engineer Portfolio"
+        />
+        <meta property="og:type" content="profile" />
+        <meta property="og:title" content="Vardhman Gupta (Kap10) — AI Agents, LLM Security & Open Source" />
+        <meta
+          property="og:description"
+          content="Apache Magpie Committer, Picado Labs builder (7.2k+ downloads), and 190+ merged OSS PRs across AI agents, developer tools, and LLM security."
+        />
+        <meta property="og:url" content="https://kaap10.github.io/portfolio" />
+        <meta property="og:image" content="https://kaap10.github.io/img/avatar.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Vardhman Gupta (Kap10) — AI Agents & Open Source" />
+        <meta
+          name="twitter:description"
+          content="Apache Magpie Committer, Picado Labs builder, and 190+ merged OSS PRs."
+        />
+        <meta name="twitter:image" content="https://kaap10.github.io/img/avatar.jpg" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'ProfilePage',
+                '@id': 'https://kaap10.github.io/portfolio#profilepage',
+                url: 'https://kaap10.github.io/portfolio',
+                name: 'Vardhman Gupta (Kap10) — Portfolio',
+                mainEntity: { '@id': 'https://kaap10.github.io/portfolio#person' },
+              },
+              {
+                '@type': 'Person',
+                '@id': 'https://kaap10.github.io/portfolio#person',
+                name: 'Vardhman Gupta',
+                alternateName: 'Kaap10',
+                url: 'https://kaap10.github.io/portfolio',
+                image: 'https://kaap10.github.io/img/avatar.jpg',
+                jobTitle: 'AI Engineer & Open Source Committer',
+                description:
+                  'Builds AI agents and developer tools, works on LLM security, Apache Magpie Committer, and Picado Labs maintainer with 190+ merged OSS PRs.',
+                knowsAbout: [
+                  'AI Agents',
+                  'LLM Security',
+                  'Developer Tools',
+                  'Open Source Software',
+                  'Model Routing',
+                  'TypeScript',
+                  'Python',
+                ],
+                sameAs: [
+                  'https://github.com/Kaap10',
+                  'https://www.linkedin.com/in/vardhmangupta2004/',
+                  'https://leetcode.com/u/Kaap10/',
+                  'https://kap10.hashnode.dev/',
+                ],
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: [
+                  {
+                    '@type': 'Question',
+                    name: 'Who is Vardhman Gupta (Kaap10)?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Vardhman Gupta (Kaap10) is an AI engineer and open-source contributor who builds AI agents and developer tools, works on LLM security, serves as an Apache Magpie Committer, and maintains Picado Labs (7.2k+ downloads, 42+ contributors) with 190+ merged PRs across OSS.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What open source projects has Vardhman Gupta contributed to?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Vardhman Gupta has 190+ merged pull requests across open-source projects including Apache Magpie (Committer), Picado Labs (Founder & Maintainer), Microsoft PyRIT, Apache Airflow, vLLM Semantic Router, and Layer5.',
+                    },
+                  },
+                ],
+              },
+            ],
+          })}
+        </script>
+      </Head>
       <main className={styles.pageContainer}>
+        <SnowfallCanvas count={45} />
         {/* Subtle Matte Technical Grid Backdrop */}
         <div className={styles.bgCanvasWrapper} aria-hidden="true">
           <div className={styles.gridOverlay} />
@@ -46,6 +133,10 @@ export default function PortfolioPage() {
                 <img
                   src="/img/avatar.jpg"
                   alt="Vardhman Gupta"
+                  width={96}
+                  height={96}
+                  decoding="async"
+                  fetchPriority="high"
                   className={styles.heroAvatar}
                 />
               </div>
@@ -58,12 +149,12 @@ export default function PortfolioPage() {
               </div>
 
               <LayoutTextFlip
-                text="> I "
+                text="> "
                 words={[
-                  'build AI Agents',
-                  'build Developer Tools',
-                  'work on LLM security',
-                  'actively contribute to OSS',
+                  'I build AI Agents',
+                  'I build Developer Tools',
+                  'I work on LLM security',
+                  'I actively contribute to OSS',
                 ]}
               />
 
@@ -91,7 +182,7 @@ export default function PortfolioPage() {
             <div className={styles.heroActionsContainer}>
               {/* Row 1: Picado Labs */}
               <div className={styles.heroActionRow}>
-                <HoverBorderGradient to="/opensource/picadolabs">
+                <HoverBorderGradient to="https://github.com/PicadoLabs">
                   <div className={styles.picadoLogoWrap}>
                     <img 
                       src="/img/picadolabs.png" 
@@ -182,6 +273,81 @@ export default function PortfolioPage() {
           {/* GitHub Contributions Heatmap (Last 4 Months, Auto-Updated) */}
           <section className={styles.githubSection}>
             <GitHubHeatmap username="Kaap10" months={4} />
+          </section>
+
+          {/* Recent Activity Section */}
+          <section className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
+              <h3 style={{ fontSize: '0.9rem', fontWeight: 600, color: '#f5f5f7', margin: 0, letterSpacing: '-0.01em' }}>
+                Recent Activity
+              </h3>
+              <span style={{ fontSize: '0.78rem', color: '#a1a1aa', fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)" }}>
+                Latest Blog Post
+              </span>
+            </div>
+
+            <a
+              href="https://kap10.hashnode.dev/claude-code-mods-apache-magpie"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'block',
+                textDecoration: 'none',
+                maxWidth: '640px',
+                margin: '0 auto',
+              }}
+            >
+              <div
+                style={{
+                  position: 'relative',
+                  aspectRatio: '16 / 9',
+                  overflow: 'hidden',
+                  borderRadius: '16px',
+                  background: '#0a0a0e',
+                  border: '1px solid rgba(255, 255, 255, 0.14)',
+                }}
+              >
+                <img
+                  src="/img/claude-code-mods.jpg"
+                  alt="How We Integrated Claude Code Mods at Apache Magpie"
+                  loading="lazy"
+                  decoding="async"
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    display: 'block',
+                  }}
+                />
+              </div>
+
+              <div style={{ marginTop: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                <img
+                  src="/img/avatar.jpg"
+                  alt="Vardhman Gupta"
+                  width={36}
+                  height={36}
+                  loading="lazy"
+                  decoding="async"
+                  style={{
+                    width: '36px',
+                    height: '36px',
+                    borderRadius: '9999px',
+                    objectFit: 'cover',
+                    flexShrink: 0,
+                  }}
+                />
+                <div style={{ display: 'flex', minWidth: 0, alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
+                  <span style={{ color: '#f5f5f7', fontSize: '0.9rem', fontWeight: 600, flexShrink: 0 }}>
+                    Vardhman Gupta
+                  </span>
+                  <span style={{ color: '#a1a1aa', fontSize: '0.875rem', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                    Wrote blog on — How We Integrated Claude Code Mods at Apache Magpie
+                  </span>
+                  <ArrowUpRight size={14} style={{ color: '#38bdf8', flexShrink: 0 }} />
+                </div>
+              </div>
+            </a>
           </section>
 
           {/* Typographic Footer Branding */}
