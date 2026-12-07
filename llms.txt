@@ -1,0 +1,24 @@
+# Vardhman Gupta (Kap10)
+
+> AI Engineer, Open Source Contributor, and Developer Tools Builder.
+
+## Overview
+Vardhman Gupta (handle: Kaap10) is a software engineer specializing in AI agents, developer tools, LLM security, and open-source software.
+
+## Key Highlights
+- **Apache Magpie**: Committer at Apache Software Foundation.
+- **Picado Labs**: Founder & Maintainer (7.2k+ downloads, 42+ contributors) — autonomous AI orchestration, dynamic cost/latency model routing, and developer agent systems.
+- **Open Source**: 190+ merged pull requests across ecosystems including Apache Magpie, Microsoft PyRIT, Apache Airflow, vLLM Semantic Router, Layer5, and more.
+
+## Pages
+- Portfolio: https://kaap10.github.io/portfolio
+- Open Source: https://kaap10.github.io/opensource
+- Projects: https://kaap10.github.io/projects
+- Resume: https://kaap10.github.io/resume
+- Technical Blogs: https://kap10.hashnode.dev/
+
+## Links
+- GitHub: https://github.com/Kaap10
+- LinkedIn: https://www.linkedin.com/in/vardhmangupta2004/
+- LeetCode: https://leetcode.com/u/Kaap10/
+- Email: vardhmangupta2004@gmail.com
