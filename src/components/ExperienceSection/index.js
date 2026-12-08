@@ -55,44 +55,207 @@ export default function ExperienceSection() {
                   rel="noopener noreferrer" 
                   className={styles.itemLink}
                 >
-                  <span>Apache Magpie Committer</span>
+                  <span>Apache Software Foundation</span>
                   <ArrowUpRight size={13} />
                 </a>
               </h3>
               <span className={styles.period}>
                 <span className={styles.liveDot} aria-hidden="true" />
-                <span>Nov'2026 — Present</span>
+                <span>Nov 2026 — Present</span>
               </span>
             </div>
 
             <div className={styles.roleSubtitle}>
-              The Apache Software Foundation · Remote
-            </div>
-
-            {/* Matte Metadata Badges */}
-            <div className={styles.metricsRow}>
-              <span className={`${styles.metricBadge} ${styles.metricBlue}`}>
-                <ShieldCheck size={12} />
-                <span>Official Committer</span>
-              </span>
-              <span className={`${styles.metricBadge} ${styles.metricMatte}`}>
-                <span>Contributor (Aug'2026 — Nov'2026)</span>
-              </span>
+              Apache Magpie Committer · Remote
             </div>
 
             <p className={styles.leadDescription}>
               Elected as an official Committer for the Apache Magpie project.
             </p>
+          </div>
+        </div>
+
+        {/* Item 1b: Apache Magpie (Nested Role Timeline) */}
+        <div className={styles.item}>
+          <div className={styles.iconCol}>
+            <div className={styles.iconCircle}>
+              <img 
+                src="/img/magpie-logo.png" 
+                alt="Apache Magpie" 
+                width={17} 
+                height={17} 
+                style={{ objectFit: 'contain', borderRadius: 3 }} 
+              />
+            </div>
+          </div>
+
+          <div className={styles.contentCol}>
+            <div className={styles.itemHeader}>
+              <h3 className={styles.itemTitle}>
+                <a 
+                  href="https://github.com/apache/magpie" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className={styles.itemLink}
+                >
+                  <span>Apache Magpie</span>
+                  <ArrowUpRight size={13} />
+                </a>
+              </h3>
+            </div>
+
+            <div className={styles.roleSubtitle}>
+              Remote
+            </div>
+
+            {/* Nested LinkedIn-style Role Timeline */}
+            <div style={{ position: 'relative', paddingLeft: '1.25rem', marginTop: '0.85rem', borderLeft: '1px solid rgba(255, 255, 255, 0.14)', display: 'flex', flexDirection: 'column', gap: '1.35rem' }}>
+              {/* Role 1: Committer */}
+              <div style={{ position: 'relative' }}>
+                <span aria-hidden="true" style={{ position: 'absolute', left: '-1.55rem', top: '0.35rem', width: '9px', height: '9px', borderRadius: '9999px', background: '#38BDF8', border: '2px solid #000000' }} />
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  <strong style={{ color: '#f5f5f7', fontSize: '0.95rem' }}>Committer</strong>
+                  <span style={{ fontSize: '0.75rem', color: '#38BDF8', fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)" }}>
+                    Nov 2026 — Present · 2 mos
+                  </span>
+                </div>
+                <p className={styles.leadDescription} style={{ marginTop: '0.35rem' }}>
+                  Official Apache Committer with write access, leading core agent tooling, security guardrails, and PR reviews across Apache Magpie.
+                </p>
+                <ul className={styles.bulletList}>
+                  <li className={styles.bulletItem}>65 Merged PRs &amp; 80 PR Reviews across the project.</li>
+                  <li className={styles.bulletItem}>Release &amp; CI verification: Built the verify-rc live checklist pane UI, active vote-tally mods, and PR head-commit CI verification.</li>
+                  <li className={styles.bulletItem}>Interactive dev &amp; review mods: Built review findings curation, live session feeds, duplicate-picker IPC, and /magpie-mod-doctor static auditor.</li>
+                  <li className={styles.bulletItem}>Security &amp; harness parity: Hardened workdir execution boundaries, aligned MCP security configs, and added Antigravity egress &amp; privacy-LLM support.</li>
+                </ul>
+              </div>
+
+              {/* Role 2: Contributor */}
+              <div style={{ position: 'relative' }}>
+                <span aria-hidden="true" style={{ position: 'absolute', left: '-1.55rem', top: '0.35rem', width: '9px', height: '9px', borderRadius: '9999px', background: '#71717A', border: '2px solid #000000' }} />
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  <strong style={{ color: '#f5f5f7', fontSize: '0.95rem' }}>Contributor</strong>
+                  <span style={{ fontSize: '0.75rem', color: '#a1a1aa', fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)" }}>
+                    Sep 2026 — Nov 2026 · 3 mos
+                  </span>
+                </div>
+                <p className={styles.leadDescription} style={{ marginTop: '0.35rem' }}>
+                  Core contributor working on LLM token optimization, deterministic security guardrails, and multi-agent runtime harnesses.
+                </p>
+                <ul className={styles.bulletList}>
+                  <li className={styles.bulletItem}>Shipped 35 merged PRs and 37 PR reviews across core framework modules.</li>
+                  <li className={styles.bulletItem}>Cut always-on skill token overhead by ~50% (~350 tokens saved per turn).</li>
+                  <li className={styles.bulletItem}>Built zero-token Claude Code CLI mods (/magpie-status, /magpie-skills) with fail-closed security hooks.</li>
+                  <li className={styles.bulletItem}>Added runtime harness adapters (Copilot CLI, Cursor, Aider, Goose, local Ollama/vLLM) and an OSV.dev stdlib HTTP vulnerability adapter.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* 1c. sqlite-graph-memory (Maintainer) */}
+        <div className={styles.item}>
+          <div className={styles.iconCol}>
+            <div className={styles.iconCircle}>
+              <img
+                src="https://github.com/tonydzi.png?size=64"
+                alt="sqlite-graph-memory"
+                width={17}
+                height={17}
+                loading="lazy"
+                decoding="async"
+                style={{ objectFit: 'contain', borderRadius: 3 }}
+              />
+            </div>
+          </div>
+
+          <div className={styles.contentCol}>
+            <div className={styles.itemHeader}>
+              <h3 className={styles.itemTitle}>
+                <a
+                  href="https://github.com/tonydzi/sqlite-graph-memory"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.itemLink}
+                >
+                  <span>sqlite-graph-memory</span>
+                  <ArrowUpRight size={13} />
+                </a>
+              </h3>
+              <span className={styles.period}>
+                <span className={styles.liveDot} aria-hidden="true" />
+                <span>Sep 28, 2026 — Present</span>
+              </span>
+            </div>
+
+            <div className={styles.roleSubtitle}>
+              Maintainer · Remote
+            </div>
+
+            <p className={styles.leadDescription}>
+              Maintainer for lightweight SQLite-backed graph memory for AI agents.
+            </p>
 
             <ul className={styles.bulletList}>
               <li className={styles.bulletItem}>
-                Building and maintaining developer tooling, multi-forge VCS adapters (GitLab, Forgejo, OSV.dev), and security sandboxing.
+                <strong>6 Merged PRs</strong> — Shipped MCP server runtime &amp; example integrations (#8), doctor diagnostics review patches (#110), JSON-RPC -32600 invalid payload validation (#32), and process exit propagation (#33).
               </li>
               <li className={styles.bulletItem}>
-                Designing Claude Code mods and automated review triage workflows.
+                Conducted code reviews, triaged community issues, and improved test coverage.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* 1d. DynaVec (Maintainer) */}
+        <div className={styles.item}>
+          <div className={styles.iconCol}>
+            <div className={styles.iconCircle}>
+              <img
+                src="https://github.com/codeforstartups.png?size=64"
+                alt="DynaVec"
+                width={17}
+                height={17}
+                loading="lazy"
+                decoding="async"
+                style={{ objectFit: 'contain', borderRadius: 3 }}
+              />
+            </div>
+          </div>
+
+          <div className={styles.contentCol}>
+            <div className={styles.itemHeader}>
+              <h3 className={styles.itemTitle}>
+                <a
+                  href="https://github.com/codeforstartups/dynavec"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.itemLink}
+                >
+                  <span>DynaVec</span>
+                  <ArrowUpRight size={13} />
+                </a>
+              </h3>
+              <span className={styles.period}>
+                <span className={styles.liveDot} aria-hidden="true" />
+                <span>Sep 20, 2026 — Present</span>
+              </span>
+            </div>
+
+            <div className={styles.roleSubtitle}>
+              Maintainer · Remote
+            </div>
+
+            <p className={styles.leadDescription}>
+              Maintainer for the dynamic vector indexing and embedding search engine.
+            </p>
+
+            <ul className={styles.bulletList}>
+              <li className={styles.bulletItem}>
+                <strong>22 Merged PRs</strong> — Implemented core ReAct &amp; Planner agent primitives (#319), regression evals &amp; CI gating (#351), real-time async streaming (astream) for OpenAI &amp; Anthropic (#329), and DynaFlow retry/fallback policies (#338).
               </li>
               <li className={styles.bulletItem}>
-                Reviewing pull requests and collaborating on codebase architecture with community maintainers.
+                Led code reviews, triaged issues, and delivered core API improvements.
               </li>
             </ul>
           </div>
@@ -149,83 +312,6 @@ export default function ExperienceSection() {
             <p className={styles.description}>
               Architecting deterministic, verify-first developer infrastructure and autonomous software engineering systems — including <strong>build-with-ai</strong> (1.4k+ downloads), <strong>AI Model Router</strong> (sub-3ms Pareto proxy), <strong>Terminal Agent</strong>, and <strong>AgentBench</strong>.
             </p>
-          </div>
-        </div>
-
-        {/* 3. Open Source Contributor */}
-        <div className={styles.item} id="experience-opensource">
-          <div className={styles.iconCol}>
-            <div className={styles.iconCircle}>
-              <GitPullRequest size={15} style={{ color: '#38BDF8' }} />
-            </div>
-          </div>
-
-          <div className={styles.contentCol}>
-            <div className={styles.itemHeader}>
-              <h3 className={styles.itemTitle}>
-                <Link to="/opensource" className={styles.itemLink}>
-                  <span>Open Source Contributor</span>
-                  <ArrowUpRight size={13} />
-                </Link>
-              </h3>
-              <span className={styles.period}>
-                <span className={styles.liveDot} aria-hidden="true" />
-                <span>Aug'2026 — Present</span>
-              </span>
-            </div>
-
-            {/* Breakdown of Major Contributions */}
-            <div className={styles.subList}>
-              <a 
-                href="https://github.com/search?q=repo%3Aapache%2Fmagpie+is%3Apr+author%3AKaap10&type=pullrequests"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.subItem}
-              >
-                <span className={styles.subItemName}>
-                  <img src="/img/apachelogo.png" alt="" width={15} height={15} style={{ objectFit: 'contain' }} />
-                  <span>Apache Magpie (Committer)</span>
-                </span>
-                <span className={styles.subItemCount}>65 Merged PRs</span>
-              </a>
-
-              <a 
-                href="https://github.com/search?q=repo%3Amicrosoft%2FPyRIT+is%3Apr+author%3AKaap10&type=pullrequests"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.subItem}
-              >
-                <span className={styles.subItemName}>
-                  <img src="/img/mslogo.png" alt="" width={14} height={14} style={{ objectFit: 'contain' }} />
-                  <span>Microsoft PyRIT (Contributor)</span>
-                </span>
-                <span className={styles.subItemCount}>39 Merged PRs</span>
-              </a>
-
-              <a 
-                href="https://github.com/search?q=repo%3Acodeforstartups%2Fdynavec+is%3Apr+author%3AKaap10&type=pullrequests"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.subItem}
-              >
-                <span className={styles.subItemName}>
-                  <Code2 size={14} style={{ color: '#38BDF8' }} />
-                  <span>DynaVec (Collaborator)</span>
-                </span>
-                <span className={styles.subItemCount}>22 Merged PRs</span>
-              </a>
-            </div>
-
-            <p className={styles.description} style={{ marginTop: '0.45rem' }}>
-              Engineered security evaluators, ReAct agent primitives, real-time async streaming pipelines, and review finding parsers across 194+ total merged pull requests.
-            </p>
-
-            <div className={styles.subListFooter}>
-              <Link to="/opensource" className={styles.viewAllBtn}>
-                <span>View All</span>
-                <ArrowUpRight size={12} />
-              </Link>
-            </div>
           </div>
         </div>
 

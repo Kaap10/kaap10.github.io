@@ -8,7 +8,7 @@ import GitHubHeatmap from '../components/GitHubHeatmap';
 import CanvasText from '../components/CanvasText';
 import EncryptedText from '../components/EncryptedText';
 import LayoutTextFlip from '../components/LayoutTextFlip';
-import SnowfallCanvas from '../components/SnowfallCanvas';
+import RecentActivityCarousel, { HIGHLIGHTS, TECHNICAL_BLOGS } from '../components/RecentActivityCarousel';
 import { 
   ArrowRight, 
   ArrowUpRight, 
@@ -114,7 +114,6 @@ export default function PortfolioPage() {
         </script>
       </Head>
       <main className={styles.pageContainer}>
-        <SnowfallCanvas count={45} />
         {/* Subtle Matte Technical Grid Backdrop */}
         <div className={styles.bgCanvasWrapper} aria-hidden="true">
           <div className={styles.gridOverlay} />
@@ -161,6 +160,9 @@ export default function PortfolioPage() {
               <ul className={styles.profileBullets}>
                 <li>
                   <a href="https://github.com/apache/magpie" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>Apache Magpie</a> Committer.
+                </li>
+                <li>
+                  Maintainer <a href="https://github.com/codeforstartups/dynavec" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@dynavec</a> and <a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@sqlite-graph-memory</a>.
                 </li>
                 <li>
                   <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>190+</Link> merged PRs across OSS.
@@ -270,84 +272,19 @@ export default function PortfolioPage() {
             <ExperienceSection />
           </section>
 
+          {/* Highlights Section */}
+          <section className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
+            <RecentActivityCarousel title="Highlights" items={HIGHLIGHTS} />
+          </section>
+
           {/* GitHub Contributions Heatmap (Last 4 Months, Auto-Updated) */}
           <section className={styles.githubSection}>
             <GitHubHeatmap username="Kaap10" months={4} />
           </section>
 
-          {/* Recent Activity Section */}
+          {/* Technical Blogs Section */}
           <section className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
-              <h3 style={{ fontSize: '0.9rem', fontWeight: 600, color: '#f5f5f7', margin: 0, letterSpacing: '-0.01em' }}>
-                Recent Activity
-              </h3>
-              <span style={{ fontSize: '0.78rem', color: '#a1a1aa', fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)" }}>
-                Latest Blog Post
-              </span>
-            </div>
-
-            <a
-              href="https://kap10.hashnode.dev/claude-code-mods-apache-magpie"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'block',
-                textDecoration: 'none',
-                maxWidth: '640px',
-                margin: '0 auto',
-              }}
-            >
-              <div
-                style={{
-                  position: 'relative',
-                  aspectRatio: '16 / 9',
-                  overflow: 'hidden',
-                  borderRadius: '16px',
-                  background: '#0a0a0e',
-                  border: '1px solid rgba(255, 255, 255, 0.14)',
-                }}
-              >
-                <img
-                  src="/img/claude-code-mods.jpg"
-                  alt="How We Integrated Claude Code Mods at Apache Magpie"
-                  loading="lazy"
-                  decoding="async"
-                  style={{
-                    width: '100%',
-                    height: '100%',
-                    objectFit: 'cover',
-                    display: 'block',
-                  }}
-                />
-              </div>
-
-              <div style={{ marginTop: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                <img
-                  src="/img/avatar.jpg"
-                  alt="Vardhman Gupta"
-                  width={36}
-                  height={36}
-                  loading="lazy"
-                  decoding="async"
-                  style={{
-                    width: '36px',
-                    height: '36px',
-                    borderRadius: '9999px',
-                    objectFit: 'cover',
-                    flexShrink: 0,
-                  }}
-                />
-                <div style={{ display: 'flex', minWidth: 0, alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
-                  <span style={{ color: '#f5f5f7', fontSize: '0.9rem', fontWeight: 600, flexShrink: 0 }}>
-                    Vardhman Gupta
-                  </span>
-                  <span style={{ color: '#a1a1aa', fontSize: '0.875rem', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                    Wrote blog on — How We Integrated Claude Code Mods at Apache Magpie
-                  </span>
-                  <ArrowUpRight size={14} style={{ color: '#38bdf8', flexShrink: 0 }} />
-                </div>
-              </div>
-            </a>
+            <RecentActivityCarousel title="Technical Blogs" items={TECHNICAL_BLOGS} />
           </section>
 
           {/* Typographic Footer Branding */}
