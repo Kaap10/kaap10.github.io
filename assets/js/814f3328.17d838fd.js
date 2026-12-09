@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkkaap10_portfolio=globalThis.webpackChunkkaap10_portfolio||[]).push([[7472],{55513(o){o.exports=JSON.parse('{"title":"Recent posts","items":[]}')}}]);

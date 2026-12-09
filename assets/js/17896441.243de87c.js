@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkkaap10_portfolio=globalThis.webpackChunkkaap10_portfolio||[]).push([[8401],{28689(a,o,r){r.d(o,{A:()=>n});var i=r(74848);r(96540);var l=r(88117);function n(a){return(0,i.jsx)(i.Fragment,{children:(0,i.jsx)(l.A,{...a})})}}}]);
