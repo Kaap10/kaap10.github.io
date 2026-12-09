@@ -77,7 +77,13 @@ const config = {
           routeBasePath: '/blogs',
           editUrl: 'https://github.com/kaap10/kaap10.github.io/tree/main/',
         },
-        blog: false,
+        blog: {
+          routeBasePath: 'notes',
+          showReadingTime: true,
+          feedOptions: {
+            type: null,
+          },
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },

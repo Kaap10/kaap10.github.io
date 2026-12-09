@@ -522,7 +522,7 @@ html.is-home-page .footer {
 
 html.plugin-docs,
 html.is-blog-page {
-  --ifm-navbar-height: 64px;
+  --ifm-navbar-height: 0px;
 }
 
 html.plugin-docs .navbar,
@@ -601,8 +601,8 @@ html.is-blog-page .navbar__link {
 html.plugin-docs .main-wrapper,
 html.is-blog-page .main-wrapper {
   background: var(--vg-bg);
-  min-height: calc(100vh - 64px);
-  padding-top: 64px !important;
+  min-height: 100vh;
+  padding-top: 0 !important;
 }
 
 html.plugin-docs [class*='docsWrapper'],
@@ -628,9 +628,9 @@ html.is-blog-page .theme-doc-breadcrumbs {
     position: sticky !important;
     background: var(--vg-bg-elevated) !important;
     border-right: 1px solid var(--vg-border) !important;
-    top: 64px !important;
-    height: calc(100vh - 64px) !important;
-    max-height: calc(100vh - 64px) !important;
+    top: 0 !important;
+    height: 100vh !important;
+    max-height: 100vh !important;
   }
 
   html.plugin-docs [class*='sidebar_'],
@@ -650,9 +650,9 @@ html.is-blog-page .theme-doc-breadcrumbs {
   html.plugin-docs .theme-doc-toc-desktop,
   html.is-blog-page .theme-doc-toc-desktop {
     position: sticky !important;
-    top: 64px !important;
-    height: calc(100vh - 64px) !important;
-    max-height: calc(100vh - 64px) !important;
+    top: 0 !important;
+    height: 100vh !important;
+    max-height: 100vh !important;
     overflow-y: auto !important;
     scrollbar-width: none !important; /* Hide Firefox scrollbar line */
     -ms-overflow-style: none !important;
