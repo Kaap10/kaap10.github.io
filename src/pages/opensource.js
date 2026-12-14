@@ -408,7 +408,7 @@ export default function OpenSourcePage() {
 
             <div className={styles.statsBadgeRow}>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightCount}>{counts.totalMerged || 194}+</strong> Merged Pull Requests
+                <strong className={styles.highlightCount}>{counts.totalMerged || 220}+</strong> Merged Pull Requests
               </span>
               <span className={styles.statsBadge}>
                 <strong className={styles.highlightCountBlue}>{counts.totalOpen || 7}</strong> In-Progress Active PRs

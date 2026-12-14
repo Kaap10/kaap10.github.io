@@ -165,10 +165,10 @@ export default function PortfolioPage() {
                   Maintainer <a href="https://github.com/codeforstartups/dynavec" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@dynavec</a> and <a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@sqlite-graph-memory</a>.
                 </li>
                 <li>
-                  <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>190+</Link> merged PRs across OSS.
+                  <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>220+</Link> merged PRs across OSS.
                 </li>
                 <li>
-                  Currently building <Link to="/opensource/picadolabs" className={styles.inlineLink}>PicadoLabs</Link> (<strong style={{ color: '#FFFFFF' }}>7.2k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>42+</strong> contributors).
+                  Currently building <Link to="/opensource/picadolabs" className={styles.inlineLink}>PicadoLabs</Link> (<strong style={{ color: '#FFFFFF' }}>7.2k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
                 </li>
               </ul>
 
@@ -235,11 +235,16 @@ export default function PortfolioPage() {
               {/* Row 3: Resume | Terminal */}
               <div className={styles.heroActionRow}>
                 <MagneticButton>
-                  <Link to="/resume" className={styles.heroLink}>
+                  <a
+                    href="/resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.heroLink}
+                  >
                     <BookOpen size={15} style={{ color: 'var(--vg-accent, #FF4D4F)' }} />
                     <span>Resume</span>
-                    <ArrowRight size={14} />
-                  </Link>
+                    <ArrowUpRight size={14} />
+                  </a>
                 </MagneticButton>
 
                 <MagneticButton>

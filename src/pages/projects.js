@@ -108,13 +108,13 @@ const PROJECTS = [
     statusType: 'live',
     isPinned: true,
     downloads: '1.4k+ Downloads',
-    contributors: '30+ Contributors',
+    contributors: '32+ Contributors',
     tagline: 'Zero-API deterministic SDLC CLI for autonomous agent-driven workflow scaffolding and verification.',
-    link: '/opensource/picadolabs',
+    link: 'https://github.com/PicadoLabs/build-with-ai',
     techStack: ['nodejs', 'typescript', 'docker', 'react'],
     preview: {
       title: 'Zero-API deterministic SDLC CLI',
-      tag: '1.4k+ Downloads · 30+ Contributors',
+      tag: '1.4k+ Downloads · 32+ Contributors',
       headline: 'Zero-API deterministic SDLC CLI',
       badgeText: '1.4k+ Downloads',
       accentColor: '#38BDF8',
@@ -128,13 +128,13 @@ const PROJECTS = [
     statusType: 'live',
     isPinned: false,
     downloads: '3.7k+ Downloads',
-    contributors: '13+ Contributors',
+    contributors: '14+ Contributors',
     tagline: 'Cost-aware LLM routing and reinforcement learning gateway with latency optimization and failover fallbacks.',
-    link: '/opensource/picadolabs',
+    link: 'https://github.com/PicadoLabs/ai-model-router',
     techStack: ['python', 'fastapi', 'redis', 'docker'],
     preview: {
       title: 'Cost-aware LLM routing & RL gateway',
-      tag: '3.7k+ Downloads · 13+ Contributors',
+      tag: '3.7k+ Downloads · 14+ Contributors',
       headline: 'Cost-aware LLM routing & RL gateway',
       badgeText: '3.7k+ Downloads',
       accentColor: '#10B981',
@@ -150,7 +150,7 @@ const PROJECTS = [
     downloads: '1.4k+ Downloads',
     contributors: '4+ Contributors',
     tagline: 'Verify-first sandboxed coding agent executing end-to-end tasks with isolated CLI tool runners and rollback checkpoints.',
-    link: '/opensource/picadolabs',
+    link: 'https://github.com/PicadoLabs/terminal-agent',
     techStack: ['python', 'docker', 'fastapi'],
     preview: {
       title: 'Verify-first sandboxed coding agent',
@@ -168,13 +168,13 @@ const PROJECTS = [
     statusType: 'live',
     isPinned: false,
     downloads: '700+ Downloads',
-    contributors: '4+ Contributors',
+    contributors: '5+ Contributors',
     tagline: 'Multi-turn coding agent eval suite benchmarking autonomous agents on polyglot tasks using deterministic rule-based scoring.',
-    link: '/opensource/picadolabs',
+    link: 'https://github.com/PicadoLabs/agent-bench',
     techStack: ['python', 'docker'],
     preview: {
       title: 'Multi-turn coding agent eval suite',
-      tag: '700+ Downloads · 4+ Contributors',
+      tag: '700+ Downloads · 5+ Contributors',
       headline: 'Multi-turn coding agent eval suite',
       badgeText: '700+ Downloads',
       accentColor: '#FF4D4F',
@@ -306,7 +306,7 @@ export default function ProjectsPage() {
                 <strong className={styles.highlightDownloads}>7.2k+</strong> Total Downloads
               </span>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightContributors}>42+</strong> Contributors
+                <strong className={styles.highlightContributors}>55+</strong> Contributors
               </span>
             </div>
           </header>

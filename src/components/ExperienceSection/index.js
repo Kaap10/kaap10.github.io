@@ -120,13 +120,12 @@ export default function ExperienceSection() {
                   </span>
                 </div>
                 <p className={styles.leadDescription} style={{ marginTop: '0.35rem' }}>
-                  Official Apache Committer with write access, leading core agent tooling, security guardrails, and PR reviews across Apache Magpie.
+                  Official Apache Committer leading core agent tooling, security guardrails, and PR reviews.
                 </p>
                 <ul className={styles.bulletList}>
-                  <li className={styles.bulletItem}>65 Merged PRs &amp; 80 PR Reviews across the project.</li>
-                  <li className={styles.bulletItem}>Release &amp; CI verification: Built the verify-rc live checklist pane UI, active vote-tally mods, and PR head-commit CI verification.</li>
-                  <li className={styles.bulletItem}>Interactive dev &amp; review mods: Built review findings curation, live session feeds, duplicate-picker IPC, and /magpie-mod-doctor static auditor.</li>
-                  <li className={styles.bulletItem}>Security &amp; harness parity: Hardened workdir execution boundaries, aligned MCP security configs, and added Antigravity egress &amp; privacy-LLM support.</li>
+                  <li className={styles.bulletItem}><strong>65+ Merged PRs</strong> &amp; <strong>80+ PR Reviews</strong> across core modules.</li>
+                  <li className={styles.bulletItem}>Built <strong>verify-rc</strong> live checklist UI, vote-tally mods, and head-commit CI verification.</li>
+                  <li className={styles.bulletItem}>Hardened workdir execution boundaries, MCP security configs, and <strong>/magpie-mod-doctor</strong>.</li>
                 </ul>
               </div>
 
@@ -140,13 +139,12 @@ export default function ExperienceSection() {
                   </span>
                 </div>
                 <p className={styles.leadDescription} style={{ marginTop: '0.35rem' }}>
-                  Core contributor working on LLM token optimization, deterministic security guardrails, and multi-agent runtime harnesses.
+                  Core contributor focused on LLM token optimization, security guardrails, and multi-agent harnesses.
                 </p>
                 <ul className={styles.bulletList}>
-                  <li className={styles.bulletItem}>Shipped 35 merged PRs and 37 PR reviews across core framework modules.</li>
-                  <li className={styles.bulletItem}>Cut always-on skill token overhead by ~50% (~350 tokens saved per turn).</li>
-                  <li className={styles.bulletItem}>Built zero-token Claude Code CLI mods (/magpie-status, /magpie-skills) with fail-closed security hooks.</li>
-                  <li className={styles.bulletItem}>Added runtime harness adapters (Copilot CLI, Cursor, Aider, Goose, local Ollama/vLLM) and an OSV.dev stdlib HTTP vulnerability adapter.</li>
+                  <li className={styles.bulletItem}><strong>35 Merged PRs</strong> &amp; <strong>37 PR Reviews</strong>; cut always-on skill token overhead by <strong>~50%</strong> (~350 tokens/turn).</li>
+                  <li className={styles.bulletItem}>Built zero-token Claude Code CLI mods (<strong>/magpie-status</strong>, <strong>/magpie-skills</strong>) with fail-closed hooks.</li>
+                  <li className={styles.bulletItem}>Shipped 5+ runtime harness adapters (Cursor, Copilot CLI, Aider, Goose, Ollama/vLLM) &amp; OSV.dev adapter.</li>
                 </ul>
               </div>
             </div>
@@ -198,10 +196,10 @@ export default function ExperienceSection() {
 
             <ul className={styles.bulletList}>
               <li className={styles.bulletItem}>
-                <strong>6 Merged PRs</strong> — Shipped MCP server runtime &amp; example integrations (#8), doctor diagnostics review patches (#110), JSON-RPC -32600 invalid payload validation (#32), and process exit propagation (#33).
+                <strong>6 Merged PRs</strong> — Shipped MCP server runtime (#8), diagnostics (#110), and JSON-RPC validation (#32, #33).
               </li>
               <li className={styles.bulletItem}>
-                Conducted code reviews, triaged community issues, and improved test coverage.
+                Led code reviews, issue triage, and agent memory retrieval improvements.
               </li>
             </ul>
           </div>
@@ -252,10 +250,10 @@ export default function ExperienceSection() {
 
             <ul className={styles.bulletList}>
               <li className={styles.bulletItem}>
-                <strong>22 Merged PRs</strong> — Implemented core ReAct &amp; Planner agent primitives (#319), regression evals &amp; CI gating (#351), real-time async streaming (astream) for OpenAI &amp; Anthropic (#329), and DynaFlow retry/fallback policies (#338).
+                <strong>22 Merged PRs</strong> — Built ReAct &amp; Planner primitives (#319), async streaming (#329), CI evals (#351), and retry policies (#338).
               </li>
               <li className={styles.bulletItem}>
-                Led code reviews, triaged issues, and delivered core API improvements.
+                Led code reviews, issue triage, and vector search performance optimizations.
               </li>
             </ul>
           </div>
@@ -297,7 +295,7 @@ export default function ExperienceSection() {
             <div className={styles.metricsRow}>
               <span className={`${styles.metricBadge} ${styles.metricBlue}`}>
                 <Users size={12} />
-                <span>42+ Contributors</span>
+                <span>55+ Contributors</span>
               </span>
               <span className={`${styles.metricBadge} ${styles.metricGreen}`}>
                 <Download size={12} />

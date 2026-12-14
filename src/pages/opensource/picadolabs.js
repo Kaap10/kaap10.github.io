@@ -24,6 +24,8 @@ import {
 } from 'lucide-react';
 import styles from './dynavec.module.css';
 import openStyles from '../opensource.module.css';
+import projectsStyles from '../projects.module.css';
+import MagneticButton from '@site/src/components/MagneticButton';
 
 const IconGithub = ({ size = 15 }) => (
   <svg viewBox="0 0 24 24" width={size} height={size} fill="currentColor" aria-hidden="true">
@@ -260,11 +262,9 @@ export default function PicadoLabsPage() {
       title="PicadoLabs"
       description="PicadoLabs open-source developer tooling, autonomous AI agents, and workflow acceleration engines."
     >
-      <main className={styles.pageContainer}>
-        {/* Subtle Ambient Glow */}
-        <div className={styles.bgGlowWrapper} aria-hidden="true">
-          <div className={styles.glowOrb} />
-        </div>
+      <main className={projectsStyles.pageContainer}>
+        {/* Subtle Matte Grid Backdrop */}
+        <div className={projectsStyles.bgGlowWrapper} aria-hidden="true" />
 
         <div className={styles.contentWrapper}>
           {/* Top Breadcrumb Navigation */}
@@ -278,7 +278,34 @@ export default function PicadoLabsPage() {
           </nav>
 
           {/* Hero Header */}
-          <header className={styles.heroHeader}>
+          {/* Header matching /projects theme */}
+          <header className={projectsStyles.pageHeader}>
+            <div style={{ width: '100%', display: 'flex', justifyContent: 'flex-start' }}>
+              <MagneticButton>
+                <Link
+                  to="/portfolio"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem',
+                    fontSize: '0.78rem',
+                    fontWeight: 600,
+                    fontFamily: "var(--ifm-font-family-monospace, 'JetBrains Mono', monospace)",
+                    color: '#FFFFFF',
+                    background: 'linear-gradient(to bottom, #3b82f6, #1d4ed8)',
+                    border: '1px solid rgba(255, 255, 255, 0.2)',
+                    boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 0 0 1px rgba(59, 130, 246, 0.45)',
+                    padding: '0.35rem 0.85rem',
+                    borderRadius: '0.5rem',
+                    textDecoration: 'none',
+                    marginBottom: '0.25rem',
+                  }}
+                >
+                  <ArrowLeft size={12} />
+                  <span>Portfolio</span>
+                </Link>
+              </MagneticButton>
+            </div>
             <div className={styles.eyebrowWrap}>
               <span className={styles.eyebrowBadge}>Open Source Organization</span>
               <span className={styles.licenseBadge}>
