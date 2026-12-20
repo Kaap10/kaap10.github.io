@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import styles from './styles.module.css';
+import ContainerTextFlip from '../ContainerTextFlip';
 
 const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -79,7 +80,9 @@ export default function GitHubHeatmap({ username = 'Kaap10', months = 4 }) {
   return (
     <div className={styles.wrapper}>
       <div className={styles.headerRow}>
-        <h3 className={styles.title}>GitHub Contributions</h3>
+        <h3 style={{ margin: 0 }}>
+          <ContainerTextFlip text="GitHub Contributions" />
+        </h3>
         <span className={styles.subtitle}>
           {loading ? 'Loading...' : `${totalCount} contributions in the last ${months} months`}
         </span>

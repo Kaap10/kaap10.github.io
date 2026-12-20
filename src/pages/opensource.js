@@ -57,7 +57,7 @@ const OSS_PROJECTS = [
     roleType: 'committer',
     category: 'agents',
     repoMatcher: (repo) => repo.toLowerCase() === 'apache/magpie',
-    defaultMerged: 93,
+    defaultMerged: 98,
     defaultOpen: 0,
     logoType: 'img',
     logoSrc: '/img/apachelogo.png',
@@ -75,7 +75,7 @@ const OSS_PROJECTS = [
     roleType: 'contributor',
     category: 'security',
     repoMatcher: (repo) => repo.toLowerCase() === 'microsoft/pyrit',
-    defaultMerged: 42,
+    defaultMerged: 44,
     defaultOpen: 1,
     logoType: 'img',
     logoSrc: '/img/mslogo.png',
@@ -408,7 +408,7 @@ export default function OpenSourcePage() {
 
             <div className={styles.statsBadgeRow}>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightCount}>{counts.totalMerged || 220}+</strong> Merged Pull Requests
+                <strong className={styles.highlightCount}>{counts.totalMerged || 227}+</strong> Merged Pull Requests
               </span>
               <span className={styles.statsBadge}>
                 <strong className={styles.highlightCountBlue}>{counts.totalOpen || 7}</strong> In-Progress Active PRs

@@ -579,7 +579,13 @@
     gap: 0.6rem;
   }
 
+  .socialTextRow {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+  }
+
   .heroActionRow {
+    flex-wrap: wrap;
     gap: 0.5rem;
   }
 
@@ -618,9 +624,9 @@
   }
 
   .heroAvatar {
-    width: 42px;
-    height: 42px;
-    border-radius: 10px;
+    width: 68px;
+    height: 68px;
+    border-radius: 14px;
   }
 
   .heroTitle {

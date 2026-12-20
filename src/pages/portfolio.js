@@ -165,7 +165,7 @@ export default function PortfolioPage() {
                   Maintainer <a href="https://github.com/codeforstartups/dynavec" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@dynavec</a> and <a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@sqlite-graph-memory</a>.
                 </li>
                 <li>
-                  <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>220+</Link> merged PRs across OSS.
+                  <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>227+</Link> merged PRs across OSS.
                 </li>
                 <li>
                   Currently building <Link to="/opensource/picadolabs" className={styles.inlineLink}>PicadoLabs</Link> (<strong style={{ color: '#FFFFFF' }}>7.2k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
@@ -177,6 +177,16 @@ export default function PortfolioPage() {
                 <a href="https://linkedin.com/in/vardhman-gupta" target="_blank" rel="noopener noreferrer" className={styles.socialTextLink}>LinkedIn</a>
                 <a href="https://leetcode.com/u/kap10/" target="_blank" rel="noopener noreferrer" className={styles.socialTextLink}>LeetCode</a>
                 <a href="mailto:vardhmangupta2004@gmail.com" className={styles.socialTextLink}>Email</a>
+                <a
+                  href="#technical-blogs"
+                  className={styles.socialTextLink}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    document.getElementById('technical-blogs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }}
+                >
+                  Technical Blogs
+                </a>
               </div>
             </div>
 
@@ -200,7 +210,7 @@ export default function PortfolioPage() {
                 </HoverBorderGradient>
               </div>
 
-              {/* Row 2: Open Source | Projects | Technical blogs */}
+              {/* Row 2: Open Source | Projects | Resume */}
               <div className={styles.heroActionRow}>
                 <MagneticButton>
                   <Link to="/opensource" className={styles.heroLink}>
@@ -220,22 +230,6 @@ export default function PortfolioPage() {
 
                 <MagneticButton>
                   <a
-                    href="https://kap10.hashnode.dev/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={styles.heroLink}
-                  >
-                    <BookOpen size={15} style={{ color: '#3B82F6' }} />
-                    <span>Technical blogs</span>
-                    <ArrowUpRight size={14} />
-                  </a>
-                </MagneticButton>
-              </div>
-
-              {/* Row 3: Resume | Terminal */}
-              <div className={styles.heroActionRow}>
-                <MagneticButton>
-                  <a
                     href="/resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -246,15 +240,28 @@ export default function PortfolioPage() {
                     <ArrowUpRight size={14} />
                   </a>
                 </MagneticButton>
-
-                <MagneticButton>
-                  <Link to="/" className={styles.heroLink}>
-                    <Terminal size={15} style={{ color: '#22C55E' }} />
-                    <span>Terminal</span>
-                    <ArrowRight size={14} />
-                  </Link>
-                </MagneticButton>
               </div>
+            </div>
+
+            {/* Section Quick-Jump Links */}
+            <div className={styles.socialTextRow} style={{ marginTop: '1.25rem', marginBottom: 0 }}>
+              {[
+                { label: 'Experience', id: 'experience' },
+                { label: 'Highlights', id: 'highlights' },
+                { label: 'GitHub Heatmap', id: 'github-heatmap' },
+              ].map((item) => (
+                <a
+                  key={item.id}
+                  href={`#${item.id}`}
+                  className={styles.socialTextLink}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }}
+                >
+                  {item.label}
+                </a>
+              ))}
             </div>
 
             {/* Command Palette Exploration Hint */}
@@ -273,22 +280,22 @@ export default function PortfolioPage() {
           </section>
 
           {/* Work Experience Section */}
-          <section className={styles.githubSection}>
+          <section id="experience" className={styles.githubSection}>
             <ExperienceSection />
           </section>
 
           {/* Highlights Section */}
-          <section className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
+          <section id="highlights" className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
             <RecentActivityCarousel title="Highlights" items={HIGHLIGHTS} />
           </section>
 
           {/* GitHub Contributions Heatmap (Last 4 Months, Auto-Updated) */}
-          <section className={styles.githubSection}>
+          <section id="github-heatmap" className={styles.githubSection}>
             <GitHubHeatmap username="Kaap10" months={4} />
           </section>
 
           {/* Technical Blogs Section */}
-          <section className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
+          <section id="technical-blogs" className={styles.githubSection} style={{ paddingTop: '1.5rem' }}>
             <RecentActivityCarousel title="Technical Blogs" items={TECHNICAL_BLOGS} />
           </section>
 

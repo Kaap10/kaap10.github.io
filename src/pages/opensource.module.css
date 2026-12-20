@@ -1114,7 +1114,15 @@
 
 @media (max-width: 768px) {
   .pageContainer {
-    padding: 4.5rem 1rem 3rem;
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .contentWrapper {
+    padding: 0.5rem 1rem 0;
+  }
+
+  .pageHeader::after {
+    left: -1rem;
   }
 
   .pageTitle {
