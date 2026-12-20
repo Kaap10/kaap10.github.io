@@ -3,6 +3,12 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 
 export const HIGHLIGHTS = [
   {
+    title: 'GitHub Maintainers Community',
+    subtitle: 'Dec 20, 2026 — Invited by @ashleywolf to collaborate on community/maintainers',
+    url: 'https://github.com/community/maintainers',
+    image: '/img/highlight-community-maintainers.png',
+  },
+  {
     title: 'Apache Magpie Committer Invitation',
     subtitle: 'Nov 9, 2026 — Invited to become an Apache Magpie Committer',
     url: 'https://github.com/apache/magpie',
@@ -23,6 +29,18 @@ export const HIGHLIGHTS = [
 ];
 
 export const TECHNICAL_BLOGS = [
+  {
+    title: 'Introduction to Building AI Applications with Foundation Models',
+    subtitle: 'Wrote blog on — Introduction to Building AI Applications with Foundation Models',
+    url: 'https://kap10.hashnode.dev/',
+    image: '/img/blog-ai-foundation-models.jpg',
+  },
+  {
+    title: 'Standardizing Claude Code Mods in Apache Magpie',
+    subtitle: 'Wrote blog on — Standardizing Claude Code Mods in Apache Magpie',
+    url: 'https://kap10.hashnode.dev/',
+    image: '/img/blog-standardizing-claude-mods.jpg',
+  },
   {
     title: 'How We Integrated Claude Code Mods at Apache Magpie',
     subtitle: 'Wrote blog on — How We Integrated Claude Code Mods at Apache Magpie',
