@@ -788,11 +788,13 @@ function GlobalTimerWidget() {
 export default function Root({ children }) {
   const location = useLocation();
 
+  const path = location?.pathname || '';
+  const clean = path.replace(/\/+$/, '') || '/';
+  const isBase = clean === '/base' || clean.startsWith('/base/');
+
   useEffect(() => {
     if (typeof document === 'undefined') return;
-    const path = location?.pathname || '';
-    const clean = path.replace(/\/+$/, '') || '/';
-    const isBlogs = clean === '/blogs' || clean.startsWith('/blogs/') || clean === '/blog' || clean.startsWith('/blog/');
+    const isBlogs = isBase || clean === '/blogs' || clean.startsWith('/blogs/') || clean === '/blog' || clean.startsWith('/blog/');
     const isHome = clean === '/' || clean === '';
 
     if (isBlogs) {
@@ -806,7 +808,7 @@ export default function Root({ children }) {
     } else {
       document.documentElement.classList.remove('is-home-page');
     }
-  }, [location?.pathname]);
+  }, [clean, isBase]);
 
   return (
     <>

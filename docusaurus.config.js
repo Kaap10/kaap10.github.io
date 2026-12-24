@@ -74,7 +74,7 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          routeBasePath: '/blogs',
+          routeBasePath: '/base',
           editUrl: 'https://github.com/kaap10/kaap10.github.io/tree/main/',
         },
         blog: {
@@ -134,7 +134,7 @@ const config = {
         contextualSearch: true,
         replaceSearchResultPathname: {
           from: /\/(?:notes|docs)\//,
-          to: '/blogs/',
+          to: '/base/',
         },
       },
       navbar: {
@@ -145,7 +145,7 @@ const config = {
           { to: '/portfolio', label: 'Home', position: 'left' },
           { to: '/opensource', label: 'Open Source', position: 'left' },
           { to: '/projects', label: 'Projects', position: 'left' },
-          { to: '/blogs/intro', label: 'Blogs', position: 'left' },
+          { to: '/base', label: 'Base', position: 'left' },
           { type: 'search', position: 'right' },
           {
             href: 'https://github.com/kaap10',

@@ -5,7 +5,14 @@ import { useLocation } from '@docusaurus/router';
 function isBlogPath(pathname) {
   if (!pathname) return false;
   const clean = pathname.replace(/\/+$/, '') || '/';
-  return clean === '/blogs' || clean.startsWith('/blogs/') || clean === '/blog' || clean.startsWith('/blog/');
+  return (
+    clean === '/base' ||
+    clean.startsWith('/base/') ||
+    clean === '/blogs' ||
+    clean.startsWith('/blogs/') ||
+    clean === '/blog' ||
+    clean.startsWith('/blog/')
+  );
 }
 
 export default function SearchBarWrapper(props) {
