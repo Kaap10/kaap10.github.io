@@ -9,6 +9,7 @@ import CanvasText from '../components/CanvasText';
 import EncryptedText from '../components/EncryptedText';
 import LayoutTextFlip from '../components/LayoutTextFlip';
 import RecentActivityCarousel, { HIGHLIGHTS, TECHNICAL_BLOGS } from '../components/RecentActivityCarousel';
+import LinkPreview from '../components/LinkPreview';
 import { 
   ArrowRight, 
   ArrowUpRight, 
@@ -159,13 +160,13 @@ export default function PortfolioPage() {
 
               <ul className={styles.profileBullets}>
                 <li>
-                  <a href="https://github.com/apache/magpie" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>Apache Magpie</a> Committer.
+                  <LinkPreview url="https://magpie.apache.org/" className={styles.inlineLink}>Apache Magpie</LinkPreview> Committer.
                 </li>
                 <li>
                   <Link to="/opensource" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>236+</Link> merged PRs across OSS.
                 </li>
                 <li>
-                  Currently building <a href="https://picadolabs.me" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>PicadoLabs</a> (<strong style={{ color: '#FFFFFF' }}>8.1k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
+                  Currently building <LinkPreview url="https://picadolabs.me" className={styles.inlineLink}>PicadoLabs</LinkPreview> (<strong style={{ color: '#FFFFFF' }}>8.1k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
                 </li>
               </ul>
 
