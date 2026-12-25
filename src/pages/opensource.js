@@ -39,7 +39,7 @@ const OSS_PROJECTS = [
     roleType: 'owner',
     category: 'agents',
     repoMatcher: (repo) => repo.toLowerCase().startsWith('picadolabs/'),
-    defaultMerged: 27,
+    defaultMerged: 32,
     defaultOpen: 0,
     logoType: 'img',
     logoSrc: '/img/picadolabs.png',
@@ -57,7 +57,7 @@ const OSS_PROJECTS = [
     roleType: 'committer',
     category: 'agents',
     repoMatcher: (repo) => repo.toLowerCase() === 'apache/magpie',
-    defaultMerged: 98,
+    defaultMerged: 102,
     defaultOpen: 0,
     logoType: 'img',
     logoSrc: '/img/apachelogo.png',
@@ -408,7 +408,7 @@ export default function OpenSourcePage() {
 
             <div className={styles.statsBadgeRow}>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightCount}>{counts.totalMerged || 227}+</strong> Merged Pull Requests
+                <strong className={styles.highlightCount}>{counts.totalMerged || 236}+</strong> Merged Pull Requests
               </span>
               <span className={styles.statsBadge}>
                 <strong className={styles.highlightCountBlue}>{counts.totalOpen || 7}</strong> In-Progress Active PRs

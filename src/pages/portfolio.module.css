@@ -162,18 +162,18 @@
 }
 
 .heroTitle {
-  font-size: 2.35rem;
+  font-size: 2.65rem;
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.1;
-  color: var(--vg-text, #F5F5F7);
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  color: #FFFFFF;
   margin: 0;
 }
 
 .profileHandle {
   font-family: 'JetBrains Mono', var(--ifm-font-family-monospace, monospace);
-  font-size: 1.05rem;
-  color: #71717A;
+  font-size: 1.1rem;
+  color: #94A3B8;
   font-weight: 400;
 }
 
@@ -202,17 +202,17 @@
 
 .profileBullets li {
   position: relative;
-  padding-left: 1.1rem;
-  font-size: 0.92rem;
-  line-height: 1.5;
-  color: #9CA3AF;
+  padding-left: 1.15rem;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #E2E8F0;
 }
 
 .profileBullets li::before {
   content: '—';
   position: absolute;
   left: 0;
-  color: #52525B;
+  color: #38BDF8;
   font-family: 'JetBrains Mono', monospace;
 }
 
@@ -238,6 +238,8 @@
 
 .socialTextLink {
   font-family: 'JetBrains Mono', var(--ifm-font-family-monospace, monospace);
+  font-size: 0.9rem;
+  color: #CBD5E1 !important;
   font-size: 0.88rem;
   color: #A1A1AA !important;
   text-decoration: none !important;

@@ -4,7 +4,7 @@
   justify-content: flex-start;
   align-items: center;
   min-height: 100vh;
-  padding: 5.5rem 1.5rem 5rem;
+  padding: 2.25rem 1.5rem 4rem;
   background-color: var(--vg-bg, #000000);
   position: relative;
   overflow: hidden;
@@ -398,7 +398,7 @@
 
 @media (max-width: 768px) {
   .pageContainer {
-    padding: 4.5rem 1rem 3rem;
+    padding: 1.5rem 1rem 3rem;
   }
 
   .pageTitle {

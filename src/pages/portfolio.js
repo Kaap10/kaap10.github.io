@@ -40,7 +40,7 @@ export default function PortfolioPage() {
         <meta property="og:title" content="Vardhman Gupta (Kap10) — AI Agents, LLM Security & Open Source" />
         <meta
           property="og:description"
-          content="Apache Magpie Committer, Picado Labs builder (7.2k+ downloads), and 190+ merged OSS PRs across AI agents, developer tools, and LLM security."
+          content="Apache Magpie Committer, Picado Labs builder (8.1k+ downloads), and 190+ merged OSS PRs across AI agents, developer tools, and LLM security."
         />
         <meta property="og:url" content="https://kaap10.github.io/portfolio" />
         <meta property="og:image" content="https://kaap10.github.io/img/avatar.jpg" />
@@ -96,7 +96,7 @@ export default function PortfolioPage() {
                     name: 'Who is Vardhman Gupta (Kaap10)?',
                     acceptedAnswer: {
                       '@type': 'Answer',
-                      text: 'Vardhman Gupta (Kaap10) is an AI engineer and open-source contributor who builds AI agents and developer tools, works on LLM security, serves as an Apache Magpie Committer, and maintains Picado Labs (7.2k+ downloads, 42+ contributors) with 190+ merged PRs across OSS.',
+                      text: 'Vardhman Gupta (Kaap10) is an AI engineer and open-source contributor who builds AI agents and developer tools, works on LLM security, serves as an Apache Magpie Committer, and maintains Picado Labs (8.1k+ downloads, 42+ contributors) with 190+ merged PRs across OSS.',
                     },
                   },
                   {
@@ -162,13 +162,10 @@ export default function PortfolioPage() {
                   <a href="https://github.com/apache/magpie" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>Apache Magpie</a> Committer.
                 </li>
                 <li>
-                  Maintainer <a href="https://github.com/codeforstartups/dynavec" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@dynavec</a> and <a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@sqlite-graph-memory</a>.
+                  <Link to="/opensource" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>236+</Link> merged PRs across OSS.
                 </li>
                 <li>
-                  <Link to="/contribution" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>227+</Link> merged PRs across OSS.
-                </li>
-                <li>
-                  Currently building <Link to="/opensource/picadolabs" className={styles.inlineLink}>PicadoLabs</Link> (<strong style={{ color: '#FFFFFF' }}>7.2k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
+                  Currently building <a href="https://picadolabs.me" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>PicadoLabs</a> (<strong style={{ color: '#FFFFFF' }}>8.1k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
                 </li>
               </ul>
 
@@ -205,7 +202,7 @@ export default function PortfolioPage() {
                     />
                   </div>
                   <span className={styles.picadoText}>Picado Labs</span>
-                  <span className={styles.picadoBadge}>7.2k+</span>
+                  <span className={styles.picadoBadge}>8.1k+</span>
                   <ArrowRight size={14} className={styles.picadoArrow} />
                 </HoverBorderGradient>
               </div>

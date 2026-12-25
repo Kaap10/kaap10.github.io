@@ -7,8 +7,8 @@ Vardhman Gupta (handle: Kaap10) is a software engineer specializing in AI agents
 
 ## Key Highlights
 - **Apache Magpie**: Committer at Apache Software Foundation.
-- **Picado Labs**: Founder & Maintainer (7.2k+ downloads, 55+ contributors) — autonomous AI orchestration, dynamic cost/latency model routing, and developer agent systems.
-- **Open Source**: 227+ merged pull requests across ecosystems including Apache Magpie, Microsoft PyRIT, Apache Airflow, vLLM Semantic Router, Layer5, and more.
+- **Picado Labs**: Founder & Maintainer (8.1k+ downloads, 55+ contributors) — autonomous AI orchestration, dynamic cost/latency model routing, and developer agent systems.
+- **Open Source**: 236+ merged pull requests across ecosystems including Apache Magpie, Microsoft PyRIT, Apache Airflow, vLLM Semantic Router, Layer5, and more.
 
 ## Pages
 - Portfolio: https://kaap10.github.io/portfolio

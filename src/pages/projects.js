@@ -303,7 +303,7 @@ export default function ProjectsPage() {
             </p>
             <div className={styles.statsBadgeRow}>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightDownloads}>7.2k+</strong> Total Downloads
+                <strong className={styles.highlightDownloads}>8.1k+</strong> Total Downloads
               </span>
               <span className={styles.statsBadge}>
                 <strong className={styles.highlightContributors}>55+</strong> Contributors

@@ -3,6 +3,9 @@ import ReactDOM from 'react-dom';
 import { useLocation } from '@docusaurus/router';
 import GlobalCommandPalette from '../components/Common/GlobalCommandPalette';
 import GlobalScratchpad from '../components/Common/GlobalScratchpad';
+import Blaze from '../components/Common/Blaze';
+
+const BLUE_ASH_COLORS = ['#020617', '#0b2a6f', '#2563eb', '#60a5fa', '#e0f2fe'];
 
 const FOCUS_KEY = 'kaap10_active_focus_session';
 const POS_KEY = 'kaap10_widget_pos';
@@ -816,6 +819,21 @@ export default function Root({ children }) {
       <GlobalTimerWidget />
       <GlobalCommandPalette />
       <GlobalScratchpad />
+      <Blaze
+        fixed
+        height={0.25}
+        intensity={0.9}
+        glow={0.55}
+        smoke={0.35}
+        sparks={0.7}
+        sparkSize={1.1}
+        depth={0.55}
+        stir={0.55}
+        turbulence={0.5}
+        speed={1}
+        scale={1}
+        colors={BLUE_ASH_COLORS}
+      />
     </>
   );
 }

@@ -38,6 +38,12 @@ export const HIGHLIGHTS = [
 
 export const TECHNICAL_BLOGS = [
   {
+    title: 'How We Built Magpie Wrapped 2026',
+    subtitle: 'Dec 24, 2026 — How We Built Magpie Wrapped 2026',
+    url: 'https://medium.com/apache-magpie/how-we-built-magpie-wrapped-2026-eaaaad94bfac',
+    image: '/img/blog-magpie-wrapped-2026.jpg',
+  },
+  {
     title: 'Introduction to Building AI Applications with Foundation Models',
     subtitle: 'Wrote blog on — Introduction to Building AI Applications with Foundation Models',
     url: 'https://kap10.hashnode.dev/',

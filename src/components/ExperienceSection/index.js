@@ -299,7 +299,7 @@ export default function ExperienceSection() {
               </span>
               <span className={`${styles.metricBadge} ${styles.metricGreen}`}>
                 <Download size={12} />
-                <span>7.2k+ Downloads</span>
+                <span>8.1k+ Downloads</span>
               </span>
               <span className={`${styles.metricBadge} ${styles.metricMatte}`}>
                 <Layers size={12} />
