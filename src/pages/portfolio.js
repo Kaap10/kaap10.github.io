@@ -7,6 +7,7 @@ import MagneticButton from '../components/MagneticButton';
 import GitHubHeatmap from '../components/GitHubHeatmap';
 import CanvasText from '../components/CanvasText';
 import EncryptedText from '../components/EncryptedText';
+import LiveClock from '../components/LiveClock';
 import LayoutTextFlip from '../components/LayoutTextFlip';
 import RecentActivityCarousel, { HIGHLIGHTS, TECHNICAL_BLOGS } from '../components/RecentActivityCarousel';
 import LinkPreview from '../components/LinkPreview';
@@ -123,8 +124,8 @@ export default function PortfolioPage() {
         <div className={styles.contentWrapper}>
           {/* Hero Section — Profile Header */}
           <section className={styles.heroSection}>
-            <p style={{ margin: '0 0 0.9rem 0', fontSize: '0.95rem', fontWeight: 500, letterSpacing: '0.01em' }}>
-              <EncryptedText text="Welcome to Portfolio :)" revealDelayMs={50} />
+            <p style={{ margin: '0 0 0.9rem 0', fontSize: '0.95rem', fontWeight: 500, letterSpacing: '0.01em', minHeight: '1.25rem' }}>
+              <LiveClock />
             </p>
             <div className={styles.profileBanner} aria-hidden="true" />
 
@@ -166,7 +167,7 @@ export default function PortfolioPage() {
                   <Link to="/opensource" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>236+</Link> merged PRs across OSS.
                 </li>
                 <li>
-                  Currently building <LinkPreview url="https://picadolabs.me" className={styles.inlineLink}>PicadoLabs</LinkPreview> (<strong style={{ color: '#FFFFFF' }}>8.1k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>55+</strong> contributors).
+                  Currently building <LinkPreview url="https://picadolabs.me" className={styles.inlineLink}>PicadoLabs</LinkPreview> (<strong style={{ color: '#FFFFFF' }}>8.1k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>76+</strong> contributors).
                 </li>
               </ul>
 
@@ -228,7 +229,7 @@ export default function PortfolioPage() {
 
                 <MagneticButton>
                   <a
-                    href="/resume.pdf"
+                    href="https://drive.google.com/file/d/1lbOLjj3cEoc9ur072oTnNF0e_OV-jR4m/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={styles.heroLink}

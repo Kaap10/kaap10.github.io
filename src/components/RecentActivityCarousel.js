@@ -118,6 +118,8 @@ export default function RecentActivityCarousel({ title = 'Highlights', items = H
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
+          flexWrap: 'wrap',
+          gap: '0.65rem',
           marginBottom: '0.85rem',
         }}
       >
@@ -127,7 +129,7 @@ export default function RecentActivityCarousel({ title = 'Highlights', items = H
 
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
           <MagneticButton>
-            <button
+              <button
               type="button"
               onClick={() => setShowAll(true)}
               style={{
@@ -141,6 +143,7 @@ export default function RecentActivityCarousel({ title = 'Highlights', items = H
                 padding: '0.32rem 0.78rem',
                 cursor: 'pointer',
                 marginRight: '0.25rem',
+                whiteSpace: 'nowrap',
               }}
             >
               View All

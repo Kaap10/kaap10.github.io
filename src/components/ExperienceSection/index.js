@@ -295,7 +295,7 @@ export default function ExperienceSection() {
             <div className={styles.metricsRow}>
               <span className={`${styles.metricBadge} ${styles.metricBlue}`}>
                 <Users size={12} />
-                <span>55+ Contributors</span>
+                <span>76+ Contributors</span>
               </span>
               <span className={`${styles.metricBadge} ${styles.metricGreen}`}>
                 <Download size={12} />
@@ -308,7 +308,7 @@ export default function ExperienceSection() {
             </div>
 
             <p className={styles.description}>
-              Architecting deterministic, verify-first developer infrastructure and autonomous software engineering systems — including <strong>build-with-ai</strong> (1.4k+ downloads), <strong>AI Model Router</strong> (sub-3ms Pareto proxy), <strong>Terminal Agent</strong>, and <strong>AgentBench</strong>.
+              Architecting deterministic, verify-first developer infrastructure and autonomous software engineering systems — including <strong>build-with-ai</strong> (1.6k+ downloads), <strong>AI Model Router</strong> (sub-3ms Pareto proxy), <strong>Terminal Agent</strong>, and <strong>AgentBench</strong>.
             </p>
           </div>
         </div>

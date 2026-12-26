@@ -107,16 +107,16 @@ const PROJECTS = [
     status: 'Live',
     statusType: 'live',
     isPinned: true,
-    downloads: '1.4k+ Downloads',
-    contributors: '32+ Contributors',
+    downloads: '1.6k+ Downloads',
+    contributors: '44+ Contributors',
     tagline: 'Zero-API deterministic SDLC CLI for autonomous agent-driven workflow scaffolding and verification.',
     link: 'https://github.com/PicadoLabs/build-with-ai',
     techStack: ['nodejs', 'typescript', 'docker', 'react'],
     preview: {
       title: 'Zero-API deterministic SDLC CLI',
-      tag: '1.4k+ Downloads · 32+ Contributors',
+      tag: '1.6k+ Downloads · 44+ Contributors',
       headline: 'Zero-API deterministic SDLC CLI',
-      badgeText: '1.4k+ Downloads',
+      badgeText: '1.6k+ Downloads',
       accentColor: '#38BDF8',
       glowColor: 'rgba(56, 189, 248, 0.28)'
     }
@@ -127,16 +127,16 @@ const PROJECTS = [
     status: 'Live',
     statusType: 'live',
     isPinned: false,
-    downloads: '3.7k+ Downloads',
-    contributors: '14+ Contributors',
+    downloads: '4k+ Downloads',
+    contributors: '18+ Contributors',
     tagline: 'Cost-aware LLM routing and reinforcement learning gateway with latency optimization and failover fallbacks.',
     link: 'https://github.com/PicadoLabs/ai-model-router',
     techStack: ['python', 'fastapi', 'redis', 'docker'],
     preview: {
       title: 'Cost-aware LLM routing & RL gateway',
-      tag: '3.7k+ Downloads · 14+ Contributors',
+      tag: '4k+ Downloads · 18+ Contributors',
       headline: 'Cost-aware LLM routing & RL gateway',
-      badgeText: '3.7k+ Downloads',
+      badgeText: '4k+ Downloads',
       accentColor: '#10B981',
       glowColor: 'rgba(16, 185, 129, 0.28)'
     }
@@ -147,16 +147,16 @@ const PROJECTS = [
     status: 'Live',
     statusType: 'live',
     isPinned: false,
-    downloads: '1.4k+ Downloads',
-    contributors: '4+ Contributors',
+    downloads: '2k+ Downloads',
+    contributors: '5+ Contributors',
     tagline: 'Verify-first sandboxed coding agent executing end-to-end tasks with isolated CLI tool runners and rollback checkpoints.',
     link: 'https://github.com/PicadoLabs/terminal-agent',
     techStack: ['python', 'docker', 'fastapi'],
     preview: {
       title: 'Verify-first sandboxed coding agent',
-      tag: '1.4k+ Downloads · 4+ Contributors',
+      tag: '2k+ Downloads · 5+ Contributors',
       headline: 'Verify-first sandboxed coding agent',
-      badgeText: '1.4k+ Downloads',
+      badgeText: '2k+ Downloads',
       accentColor: '#FACC15',
       glowColor: 'rgba(250, 204, 21, 0.28)'
     }
@@ -167,16 +167,16 @@ const PROJECTS = [
     status: 'Live',
     statusType: 'live',
     isPinned: false,
-    downloads: '700+ Downloads',
-    contributors: '5+ Contributors',
+    downloads: '1.1k+ Downloads',
+    contributors: '9+ Contributors',
     tagline: 'Multi-turn coding agent eval suite benchmarking autonomous agents on polyglot tasks using deterministic rule-based scoring.',
     link: 'https://github.com/PicadoLabs/agent-bench',
     techStack: ['python', 'docker'],
     preview: {
       title: 'Multi-turn coding agent eval suite',
-      tag: '700+ Downloads · 5+ Contributors',
+      tag: '1.1k+ Downloads · 9+ Contributors',
       headline: 'Multi-turn coding agent eval suite',
-      badgeText: '700+ Downloads',
+      badgeText: '1.1k+ Downloads',
       accentColor: '#FF4D4F',
       glowColor: 'rgba(255, 77, 79, 0.28)'
     }
@@ -306,7 +306,7 @@ export default function ProjectsPage() {
                 <strong className={styles.highlightDownloads}>8.1k+</strong> Total Downloads
               </span>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightContributors}>55+</strong> Contributors
+                <strong className={styles.highlightContributors}>76+</strong> Contributors
               </span>
             </div>
           </header>
@@ -348,10 +348,6 @@ export default function ProjectsPage() {
                       <h3 className={styles.mockupHeadline}>
                         {project.preview.headline}
                       </h3>
-                      <div className={styles.mockupSearchBar}>
-                        <Terminal size={12} style={{ color: project.preview.accentColor }} />
-                        <span>Ready for inference &amp; deployment...</span>
-                      </div>
                     </div>
                   </div>
                 </div>
