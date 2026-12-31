@@ -22,9 +22,14 @@ export default function ExperienceSection() {
       <div className={styles.header}>
         <div className={styles.titleWrap}>
           <h2 className={styles.title}>
-            Work{' '}
+            <span style={{ textDecoration: 'underline', textUnderlineOffset: '5px', textDecorationColor: 'rgba(255, 255, 255, 0.45)' }}>Work</span>{' '}
             <PointerHighlight>
               <span>Experience</span>
+            </PointerHighlight>{' '}
+            and{' '}
+            <span style={{ textDecoration: 'underline', textUnderlineOffset: '5px', textDecorationColor: 'rgba(255, 255, 255, 0.45)' }}>Open Source</span>{' '}
+            <PointerHighlight>
+              <span>Contributions</span>
             </PointerHighlight>
           </h2>
         </div>
@@ -123,7 +128,7 @@ export default function ExperienceSection() {
                   Official Apache Committer leading core agent tooling, security guardrails, and PR reviews.
                 </p>
                 <ul className={styles.bulletList}>
-                  <li className={styles.bulletItem}><strong>65+ Merged PRs</strong> &amp; <strong>80+ PR Reviews</strong> across core modules.</li>
+                  <li className={styles.bulletItem}><strong>110+ Merged PRs</strong> &amp; <strong>80+ PR Reviews</strong> across core modules.</li>
                   <li className={styles.bulletItem}>Built <strong>verify-rc</strong> live checklist UI, vote-tally mods, and head-commit CI verification.</li>
                   <li className={styles.bulletItem}>Hardened workdir execution boundaries, MCP security configs, and <strong>/magpie-mod-doctor</strong>.</li>
                 </ul>

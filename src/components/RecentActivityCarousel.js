@@ -11,6 +11,12 @@ export const HIGHLIGHTS = [
     image: '/img/highlight-community-maintainers.png',
   },
   {
+    title: 'build-with-ai Selected for PBWoC',
+    subtitle: 'Dec 14, 2026 — build-with-ai selected for Point Blank Winter of Code (PBWoC)',
+    url: 'https://github.com/PicadoLabs/build-with-ai',
+    image: '/img/highlight-pbwoc.png',
+  },
+  {
     title: 'Apache Organization Invitation',
     subtitle: 'Nov 11, 2026 — Invited to join the Apache organization',
     url: 'https://github.com/apache',

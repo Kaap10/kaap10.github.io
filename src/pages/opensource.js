@@ -39,7 +39,7 @@ const OSS_PROJECTS = [
     roleType: 'owner',
     category: 'agents',
     repoMatcher: (repo) => repo.toLowerCase().startsWith('picadolabs/'),
-    defaultMerged: 32,
+    defaultMerged: 33,
     defaultOpen: 0,
     logoType: 'img',
     logoSrc: '/img/picadolabs.png',
@@ -57,7 +57,7 @@ const OSS_PROJECTS = [
     roleType: 'committer',
     category: 'agents',
     repoMatcher: (repo) => repo.toLowerCase() === 'apache/magpie',
-    defaultMerged: 102,
+    defaultMerged: 110,
     defaultOpen: 0,
     logoType: 'img',
     logoSrc: '/img/apachelogo.png',
@@ -350,14 +350,51 @@ export default function OpenSourcePage() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [counts, setCounts] = useState(() => computeVerifiedCounts());
 
-  // Clear stale cached items from previous truncated calls
+  // Auto-fetch live merged/open PR totals from GitHub with 1h localStorage cache
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      try {
-        localStorage.removeItem('gh_org_counts_v1_Kaap10');
-        localStorage.removeItem('gh_oss_counts_v2_Kaap10');
-      } catch {}
-    }
+    if (typeof window === 'undefined') return undefined;
+    let active = true;
+    const CACHE_KEY = 'gh_live_pr_totals_v1_Kaap10';
+    const CACHE_TTL = 60 * 60 * 1000; // 1 hour
+
+    try {
+      localStorage.removeItem('gh_org_counts_v1_Kaap10');
+      localStorage.removeItem('gh_oss_counts_v2_Kaap10');
+      const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+      if (cached && Date.now() - cached.ts < CACHE_TTL) {
+        setCounts((prev) => ({
+          ...prev,
+          totalMerged: Math.max(prev.totalMerged || 0, cached.merged || 0),
+          totalOpen: typeof cached.open === 'number' ? cached.open : prev.totalOpen,
+        }));
+        return undefined;
+      }
+    } catch {}
+
+    Promise.all([
+      fetch('https://api.github.com/search/issues?q=is:pr+is:merged+author:Kaap10&per_page=1').then((r) => (r.ok ? r.json() : null)),
+      fetch('https://api.github.com/search/issues?q=is:pr+is:open+author:Kaap10&per_page=1').then((r) => (r.ok ? r.json() : null)),
+    ])
+      .then(([mergedRes, openRes]) => {
+        if (!active) return;
+        const merged = typeof mergedRes?.total_count === 'number' ? mergedRes.total_count : null;
+        const open = typeof openRes?.total_count === 'number' ? openRes.total_count : null;
+        if (merged !== null || open !== null) {
+          setCounts((prev) => ({
+            ...prev,
+            totalMerged: merged !== null ? Math.max(prev.totalMerged || 0, merged) : prev.totalMerged,
+            totalOpen: open !== null ? open : prev.totalOpen,
+          }));
+          try {
+            localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), merged, open }));
+          } catch {}
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const filteredProjects = useMemo(() => {
@@ -408,7 +445,7 @@ export default function OpenSourcePage() {
 
             <div className={styles.statsBadgeRow}>
               <span className={styles.statsBadge}>
-                <strong className={styles.highlightCount}>{Math.max(counts.totalMerged || 0, 236)}+</strong> Merged Pull Requests
+                <strong className={styles.highlightCount}>{Math.max(counts.totalMerged || 0, 250)}+</strong> Merged Pull Requests
               </span>
               <span className={styles.statsBadge}>
                 <strong className={styles.highlightCountBlue}>{counts.totalOpen || 7}</strong> In-Progress Active PRs

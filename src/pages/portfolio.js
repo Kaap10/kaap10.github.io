@@ -164,7 +164,10 @@ export default function PortfolioPage() {
                   <LinkPreview url="https://magpie.apache.org/" className={styles.inlineLink}>Apache Magpie</LinkPreview> Committer.
                 </li>
                 <li>
-                  <Link to="/opensource" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>236+</Link> merged PRs across OSS.
+                  Maintainer <a href="https://github.com/codeforstartups/dynavec" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@dynavec</a> and <a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>@sqlite-graph-memory</a>.
+                </li>
+                <li>
+                  <Link to="/opensource" className={styles.inlineLink} style={{ color: '#FFFFFF', fontWeight: 700 }}>250+</Link> merged PRs &amp; <strong style={{ color: '#FFFFFF' }}>463+</strong> PRs reviewed across OSS.
                 </li>
                 <li>
                   Currently building <LinkPreview url="https://picadolabs.me" className={styles.inlineLink}>PicadoLabs</LinkPreview> (<strong style={{ color: '#FFFFFF' }}>8.1k+</strong> downloads, <strong style={{ color: '#FFFFFF' }}>76+</strong> contributors).
