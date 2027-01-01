@@ -30,31 +30,24 @@ export default function GitHubHeatmap({ username = 'Kaap10', months = 4 }) {
       return { weeks: [], monthLabels: [], totalCount: 0 };
     }
 
-    const now = new Date();
-    const cutoff = new Date(now);
-    cutoff.setMonth(cutoff.getMonth() - months);
-    // Align cutoff to Sunday so the first column starts cleanly
-    cutoff.setDate(cutoff.getDate() - cutoff.getDay());
-    const cutoffStr = cutoff.toISOString().slice(0, 10);
+    // Show Aug 22, 2026 to Feb 28, 2027, aligned to Sunday for clean columns
+    const start = new Date('2026-08-22T00:00:00');
+    start.setDate(start.getDate() - start.getDay());
+    const startStr = start.toISOString().slice(0, 10);
+    const endStr = '2027-02-28';
 
-    const recent = contributions.filter((d) => d.date >= cutoffStr);
-    const total = recent.reduce((sum, d) => sum + (d.count || 0), 0);
+    const byDate = new Map(contributions.map((d) => [d.date, d]));
+    const recent = [];
+    let total = 0;
 
-    // Pad remaining days up to Dec 31 of the current year
-    const endOfYearStr = `${now.getFullYear()}-12-31`;
-    const lastDateStr = recent.length ? recent[recent.length - 1].date : cutoffStr;
-    if (lastDateStr < endOfYearStr) {
-      const cursor = new Date(lastDateStr + 'T00:00:00');
-      const endDate = new Date(endOfYearStr + 'T00:00:00');
+    const cursor = new Date(start);
+    const endDate = new Date(endStr + 'T00:00:00');
+    while (cursor <= endDate) {
+      const dateStr = cursor.toISOString().slice(0, 10);
+      const entry = byDate.get(dateStr) || { date: dateStr, count: 0, level: 0 };
+      recent.push(entry);
+      total += entry.count || 0;
       cursor.setDate(cursor.getDate() + 1);
-      while (cursor <= endDate) {
-        recent.push({
-          date: cursor.toISOString().slice(0, 10),
-          count: 0,
-          level: 0,
-        });
-        cursor.setDate(cursor.getDate() + 1);
-      }
     }
 
     const groupedWeeks = [];
@@ -84,7 +77,7 @@ export default function GitHubHeatmap({ username = 'Kaap10', months = 4 }) {
           <ContainerTextFlip text="GitHub Contributions" />
         </h3>
         <span className={styles.subtitle}>
-          {loading ? 'Loading...' : `${totalCount} contributions in the last ${months} months`}
+          {loading ? 'Loading...' : `${totalCount} contributions`}
         </span>
       </div>
 
